@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "03f4a66d-830d-4d14-9543-6e8b106bacb0",
+  "kind": "audio",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "94f2405c4a854f91",
+  "source": {
+    "original": "/tmp/claude-1000/s/350668336254/scratchpad/p7raw/radio_switch.wav",
+    "author": "Red Pencil team",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "tools/make_sounds.py",
+    "notes": null
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "88359072-9514-470b-b3d1-888618f1d1b2",
+  "kind": "audio",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "3b4dc23627f3f9ca",
+  "source": {
+    "original": "/tmp/claude-1000/s/350668336254/scratchpad/p7raw/cue_drawer_open.wav",
+    "author": "Red Pencil team",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "tools/make_sounds.py",
+    "notes": null
+  }
+}

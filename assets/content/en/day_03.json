@@ -1,0 +1,127 @@
+{
+  "day": 3,
+  "directives": [
+    {
+      "number": 3,
+      "rule": "persons",
+      "text": "Persons. The following persons may not be mentioned in open print, including captions, lists and quotations: Rudakov, Gennady Semyonovich; Melnik, Anatoly Ilyich; Zotova, Lyudmila Pavlovna."
+    }
+  ],
+  "articles": [
+    {
+      "id": "d03_gymnast",
+      "headline": "Gold on the Beam",
+      "byline": "Yu. Karpenko",
+      "interest": 7,
+      "text": "{E:gold|Fourteen-year-old Tanya Rudakova of the Khimik youth sports club is the new regional gymnastics champion} in the girls' event. She performed her deciding routine on the beam without a single slip, and the judges gave her 9.6.\n\nTanya has been training for six years, six days a week, four hours a day after school. Her coach, E. V. Garipova, a former gymnast, says the girl has a rare sense of balance.\n\n{E:next|In March Rudakova will compete in the republic championship} as a member of the regional team.",
+      "violations": {},
+      "essentials": {
+        "gold": {
+          "weight": 2,
+          "truth": false
+        },
+        "next": {
+          "weight": 1,
+          "truth": false
+        }
+      },
+      "alternative": {
+        "headline": "From Stalingrad to Zaton",
+        "byline": "From our correspondents",
+        "text": "In June the first tractor rolled off the line at the Stalingrad Tractor Plant. Now {E:gold|Zaton has opened a course for tractor drivers.}\n\nA chalk drawing on the board shows an engine in section. At the students’ request the instructor left room beside it for a real engine. So far the district has sent one piston.\n\n{E:next|The first class will begin field practice in spring.}"
+      }
+    },
+    {
+      "id": "d03_flats",
+      "headline": "Soviet to Review Housing List",
+      "byline": "V. Lukina",
+      "interest": 8,
+      "text": "{E:keys|Twelve families of bridge builders have been given the keys to flats} in the new block on Mira Street. For two and a half years Pavel Dyomin's brigade lived in site huts on the bank of the Ozyorka while they built the bridge to Zaton.\n\n{E:word|\"Comrade {V:rud|Rudakov} promised us the flats when the first pile went in,\" says the brigade leader. \"And he kept his word.\"}\n\nThe whole brigade celebrated the move together. Dyomin admits he could not sleep his first night in the new flat: it was too quiet, and he could not hear the river.\n\nMill delegates urged the city Soviet to rehouse families still wintering in barracks.",
+      "violations": {
+        "rud": {
+          "rule": "persons",
+          "severity": 2
+        }
+      },
+      "essentials": {
+        "keys": {
+          "weight": 2,
+          "truth": false
+        },
+        "word": {
+          "weight": 1,
+          "truth": false
+        }
+      }
+    },
+    {
+      "id": "d03_tangerines",
+      "headline": "Tangerines for the Holiday",
+      "byline": "Our correspondent",
+      "interest": 7,
+      "text": "The director of the city trade department, V. A. {V:shubin|Shubin}, says that {E:fruit|tangerines and lemons will be in the city's shops for New Year}, along with Indian tea, buckwheat and tinned peas.\n\n{E:where|To prevent queues they will go on sale in six shops at once and in factory canteens.} Tangerines will be limited to two kilograms per customer.\n\nThe trade department reminds readers that the New Year tree market opens on the twentieth of December in Chemists' Square, and asks shoppers to bring their own bags: paper bags are in short supply.",
+      "violations": {
+        "shubin": {
+          "rule": "persons",
+          "severity": 2
+        }
+      },
+      "essentials": {
+        "fruit": {
+          "weight": 2,
+          "truth": false
+        },
+        "where": {
+          "weight": 1,
+          "truth": false
+        }
+      }
+    },
+    {
+      "id": "d03_flu",
+      "headline": "Flu: What You Need to Know",
+      "byline": "City sanitary and epidemiological station",
+      "interest": 7,
+      "text": "{E:flu|Flu is on the rise in the city}: {V:ill|2,400} people went to their doctors last week. The sanitary station advises parents not to send children with a cold to nursery, to air rooms more often, and to keep away from the cinema and the market unless they must.\n\nUntil the end of December there are no visits to patients at the city hospital. Parcels are accepted at the admissions office from 4 to 7 p.m.\n\n{E:clinic|Polyclinics are open until 9 p.m., and a doctor can be called out on 3-12-40.}",
+      "violations": {
+        "ill": {
+          "rule": "figures",
+          "severity": 1
+        }
+      },
+      "essentials": {
+        "flu": {
+          "weight": 1,
+          "truth": true
+        },
+        "clinic": {
+          "weight": 2,
+          "truth": false
+        }
+      },
+      "alternative": {
+        "headline": "A Sick Note and a Bonus",
+        "byline": "From our correspondents",
+        "text": "{E:flu|Influenza has left looms idle in the weaving shed.} The city registered {V:ill|2,400} cases this week.\n\nThe factory committee rejected a motion to strip sick workers of their shock-worker status. Weaver Minayeva laid two papers on the table. One ordered her to stay in bed. The other told her to report for duty.\n\n{E:clinic|The clinic will open an evening surgery for the second shift tomorrow.}"
+      }
+    },
+    {
+      "id": "d03_clock",
+      "headline": "The Station Clock Is Going Again",
+      "byline": "L. Safonova",
+      "interest": 6,
+      "text": "{E:clock|The clock on the railway station tower, stopped for nine years, is going again.} It was mended by Ivan Timofeyevich Kurochkin, a pensioner who spent forty years as a watchmaker in the workshop on Station Square.\n\nWhen he retired this summer, he asked the stationmaster for the key to the tower. He spent every evening up there: he stripped the movement, turned two new gears and fitted a new axle.\n\n\"The clock wasn't broken, it was forgotten,\" says Kurochkin. \"{E:wind|From now on I will wind it myself, every Saturday.}\"\n\nCommuters set their watches by the station again.",
+      "violations": {},
+      "essentials": {
+        "clock": {
+          "weight": 2,
+          "truth": false
+        },
+        "wind": {
+          "weight": 1,
+          "truth": false
+        }
+      }
+    }
+  ]
+}

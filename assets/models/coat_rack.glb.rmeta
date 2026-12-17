@@ -1,0 +1,49 @@
+{
+  "format_version": 1,
+  "id": "558cb934-037e-4d48-b8ab-8ae5b34137b2",
+  "kind": "gltf",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "cc0e2f86e15ed03d",
+  "source": {
+    "original": "art/coat_rack.glb",
+    "author": "Red Pencil team (tools/make_*.py)",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "Blender 5.3.1 tools/make_*.py (spikes/art)",
+    "notes": null
+  },
+  "cooked": [
+    "coat_rack.gltf-image-0-sampler-0-linear.rtexture",
+    "coat_rack.gltf-image-1-sampler-0-srgb.rtexture",
+    "coat_rack.gltf-image-2-sampler-0-linear.rtexture",
+    "coat_rack.gltf-image-3-sampler-0-srgb.rtexture",
+    "coat_rack.gltf-image-4-sampler-0-linear.rtexture",
+    "coat_rack.gltf-image-5-sampler-0-srgb.rtexture",
+    "coat_rack.gltf-image-6-sampler-0-linear.rtexture",
+    "coat_rack.gltf-image-7-sampler-0-srgb.rtexture",
+    "coat_rack.mesh-0-0.lod1.rmesh",
+    "coat_rack.mesh-0-0.lod2.rmesh",
+    "coat_rack.mesh-0-0.lod3.rmesh",
+    "coat_rack.mesh-0-0.rlod",
+    "coat_rack.mesh-0-0.rmesh",
+    "coat_rack.mesh-0-1.rmesh",
+    "coat_rack.mesh-1-0.lod1.rmesh",
+    "coat_rack.mesh-1-0.lod2.rmesh",
+    "coat_rack.mesh-1-0.lod3.rmesh",
+    "coat_rack.mesh-1-0.rlod",
+    "coat_rack.mesh-1-0.rmesh",
+    "coat_rack.mesh-2-0.lod1.rmesh",
+    "coat_rack.mesh-2-0.lod2.rmesh",
+    "coat_rack.mesh-2-0.lod3.rmesh",
+    "coat_rack.mesh-2-0.rlod",
+    "coat_rack.mesh-2-0.rmesh",
+    "coat_rack.mesh-3-0.lod1.rmesh",
+    "coat_rack.mesh-3-0.lod2.rmesh",
+    "coat_rack.mesh-3-0.lod3.rmesh",
+    "coat_rack.mesh-3-0.rlod",
+    "coat_rack.mesh-3-0.rmesh"
+  ]
+}

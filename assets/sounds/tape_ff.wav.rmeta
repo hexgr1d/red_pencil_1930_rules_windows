@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "a1652f12-0830-48ee-88ed-48339753dada",
+  "kind": "audio",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "d942b476019e3084",
+  "source": {
+    "original": "/tmp/claude-1000/s/350668336254/scratchpad/p7raw/tape_ff.wav",
+    "author": "Red Pencil team",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "tools/make_sounds.py",
+    "notes": null
+  }
+}

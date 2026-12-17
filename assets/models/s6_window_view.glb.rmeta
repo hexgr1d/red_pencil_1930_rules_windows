@@ -1,0 +1,24 @@
+{
+  "format_version": 1,
+  "id": "d4e5ac3b-4201-4eca-acc8-8e3088b40ac0",
+  "kind": "gltf",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "1ee3c09fc93756f7",
+  "source": {
+    "original": "art/s6_window_view.glb",
+    "author": "Red Pencil team (tools/make_*.py)",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "Blender 5.3.1 tools/make_*.py (spikes/art)",
+    "notes": null
+  },
+  "cooked": [
+    "s6_window_view.gltf-image-0-sampler-0-srgb.rtexture",
+    "s6_window_view.gltf-image-1-sampler-0-srgb.rtexture",
+    "s6_window_view.mesh-0-0.rmesh",
+    "s6_window_view.mesh-1-0.rmesh"
+  ]
+}

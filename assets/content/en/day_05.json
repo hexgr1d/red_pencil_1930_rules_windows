@@ -1,0 +1,149 @@
+{
+  "day": 5,
+  "directives": [
+    {
+      "number": 5,
+      "rule": "subtext",
+      "text": "Subtext. The following are not permitted: texts in which the first letters of lines or paragraphs spell out words (acrostics); allegory or double meaning that allows a piece to be read as a judgement on present-day life, including in the Chess, Weather and Literary Page columns."
+    }
+  ],
+  "articles": [
+    {
+      "id": "d05_poem",
+      "headline": "Literary Page: November",
+      "byline": "I. Shapoval",
+      "interest": 5,
+      "text": "{E:intro|These lines were sent to us by I. F. Shapoval, a veteran of labour who worked as a fitter at Azotkhim for forty years.} He began writing poetry after he retired.\n\n{V:acro|Rain} thins the copse above the river's bend,\n\n{V:acro|Unhurried} summer leaves without goodbye.\n\n{V:acro|Dark} trees remember well your voice, my friend,\n\n{V:acro|And} wind bears off a name across the sky.\n\n{V:acro|Kind} autumn will not tell me where you went.\n\n{V:acro|One} leaf goes circling down where all is still.\n\n{E:spring|{V:acro|Vernal} sun will come again and warm the hill.}",
+      "violations": {
+        "acro": {
+          "rule": "subtext",
+          "severity": 2
+        }
+      },
+      "essentials": {
+        "intro": {
+          "weight": 1,
+          "truth": false
+        },
+        "spring": {
+          "weight": 2,
+          "truth": false
+        }
+      }
+    },
+    {
+      "id": "d05_chess",
+      "headline": "Chess: The Queen Sacrifice",
+      "byline": "O. Yasinsky, Candidate Master",
+      "interest": 6,
+      "text": "{E:champ|The new city chess champion is Viktor Pryakhin, an engineer at Azotkhim.} In the last round, playing Black, he beat last year's champion, the maths teacher S. L. Burov.\n\nThe game was decided on move 24. {E:move|Pryakhin gave up his queen for a rook and a bishop, and by morning, as in the city {V:sub|Soviet}, yesterday’s {V:sub|leader} was forgotten.}\n\nCan readers find how White could have saved the game on move 23? The answer will appear in our next column.",
+      "violations": {
+        "sub": {
+          "rule": "subtext",
+          "severity": 1
+        }
+      },
+      "essentials": {
+        "champ": {
+          "weight": 2,
+          "truth": false
+        },
+        "move": {
+          "weight": 1,
+          "truth": false
+        }
+      }
+    },
+    {
+      "id": "d05_weather",
+      "headline": "Weather",
+      "byline": "Hydrometeorological bureau",
+      "interest": 5,
+      "text": "{E:fcst|Cloudy at the weekend with occasional snow, down to minus 14 at night and minus 8 by day}; no clearing is expected in the near future, and forecasters promise no change for the better.\n\n{E:ice|The Ozyorka is not expected to freeze over before early December.} Anglers are asked to keep off the ice until then: near the banks it is thin, and in midstream the water is still open.\n\nSunrise 8.52 a.m., sunset 4.31 p.m.; the day is 7 hours 39 minutes long. The moon is in its last quarter.",
+      "violations": {},
+      "essentials": {
+        "fcst": {
+          "weight": 2,
+          "truth": false
+        },
+        "ice": {
+          "weight": 1,
+          "truth": false
+        }
+      }
+    },
+    {
+      "id": "d05_crane",
+      "headline": "Above the Shop Floor",
+      "byline": "V. Lukina",
+      "interest": 7,
+      "text": "{E:crane|Galina Chernova, a crane operator in the ammonia shop at Azotkhim, has worked twelve metres above the floor for twenty years.} From the cab of her overhead crane she can see the whole shop and, through the upper windows, the Ozyorka.\n\n\"In summer I watch the boys fishing by the dam, in winter the steam standing over the river,\" she says. \"I can tell the season by the river before the calendar does.\"\n\n{E:pupil|This year Galina Petrovna has trained her third apprentice}: you can't learn the crane in a month; you need an eye for it.\n\nDown on the floor they call her \"our Galochka\".",
+      "violations": {},
+      "essentials": {
+        "crane": {
+          "weight": 2,
+          "truth": false
+        },
+        "pupil": {
+          "weight": 1,
+          "truth": false
+        }
+      },
+      "alternative": {
+        "headline": "A Mandate from the Mill",
+        "byline": "From our correspondents",
+        "text": "{E:crane|The women of the spinning mill have nominated yarn winder Darya Vlasova for the city Soviet.} The meeting went past midnight. The benches had already gone to the hall next door, so everyone stood for the outgoing deputy’s report.\n\nVlasova agreed to stand on one condition.\n\n{E:pupil|Every Friday the deputy will meet constituents by the work roster in the mill.}"
+      }
+    },
+    {
+      "id": "d05_roof",
+      "headline": "A Roof to Remember",
+      "byline": "A. Demchenko",
+      "interest": 6,
+      "text": "In the summer Housing Office No. 6 reported that it had repaired the roof of No. 14 Stroiteley Street. The certificate was signed and the work was accepted with the mark \"excellent\".\n\nWith the first wet snow the tenants on the top floor set out basins and buckets. The head of the office, Yu. S. Pyzhov, replied to their complaints that the roof had been repaired and so could not leak.\n\n{E:leak|\"Perhaps it isn't dripping from the roof but from the sky?\" he asked the pensioner Ye. K. Gavrilyuk, who had brought him a full bucket.}\n\n{E:fix|The editors ask the city housing department to find out where the water in No. 14 is coming from.}",
+      "violations": {},
+      "essentials": {
+        "leak": {
+          "weight": 1,
+          "truth": true
+        },
+        "fix": {
+          "weight": 2,
+          "truth": false
+        }
+      },
+      "alternative": {
+        "headline": "Bonds in the Pay Packet",
+        "byline": "From our correspondents",
+        "text": "{E:leak|The timber yard cashier deducted subscriptions to the Five-Year Plan loan from porters’ wages without consent.} Even the signature beside “voluntary” in Ivan Chesnokov’s paybook belonged to somebody else.\n\nThe cashier told the union committee he had been in a hurry to finish the drive by the holiday.\n\n{E:fix|The committee ordered refunds and a fresh collection of applications.}"
+      }
+    },
+    {
+      "id": "d05_letter",
+      "headline": "A Mandate on Food Supplies",
+      "byline": "Letter to the editor",
+      "interest": 7,
+      "text": "{E:empty|For three weeks there have been no potatoes in the greengrocers of our neighbourhood.} The assistants say the Zaozyorny state farm lifted only {V:crop|3,100} tonnes and there is nothing to bring. And my neighbour swears that {V:radio|foreign} {V:radio|radio} has already reported on our poor harvest. Please tell us where we can buy potatoes.\n\nYe. Mokhova, Stroiteley Street.\n\nEDITOR'S NOTE. The city trade department tells us that {E:supply|from Monday potatoes will be brought in from the Sosnovka district, first of all to the shops on Stroiteley Street and in Zaton.}\n\nAt our election meeting we instructed the deputies to inspect the stores. Who will report back to us?",
+      "violations": {
+        "crop": {
+          "rule": "figures",
+          "severity": 1
+        },
+        "radio": {
+          "rule": "abroad",
+          "severity": 1
+        }
+      },
+      "essentials": {
+        "empty": {
+          "weight": 1,
+          "truth": true
+        },
+        "supply": {
+          "weight": 2,
+          "truth": false
+        }
+      }
+    }
+  ]
+}

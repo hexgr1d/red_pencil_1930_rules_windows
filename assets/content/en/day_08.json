@@ -1,0 +1,146 @@
+{
+  "day": 8,
+  "directives": [],
+  "articles": [
+    {
+      "id": "d08_rental",
+      "headline": "Hire It, Don't Buy It",
+      "byline": "Our correspondent",
+      "interest": 6,
+      "text": "{E:open|The City Consumer Services Combine has opened a hire point at 3 Mira Street.} You can hire an iron, a samovar, even a gramophone, by the month. {E:price|The gramophone costs 2 roubles 40 kopecks a month, a samovar one rouble twenty.}\n\nIt was to open on Monday, but after the accident at {V:acc|Azotkhim} the city authorities took the lorry with the irons.\n\nThe manager, V. N. Sizova, complains that demand is low: the November hire plan is only {V:plan|60} per cent met.\n\n\"People still think a thing has to be bought. I saw a hire point like this in Leipzig: they have {V:cmp|twice} the choice we do.\"",
+      "violations": {
+        "plan": {
+          "rule": "figures",
+          "severity": 2
+        },
+        "cmp": {
+          "rule": "abroad",
+          "severity": 1
+        },
+        "acc": {
+          "rule": "silence",
+          "severity": 3
+        }
+      },
+      "essentials": {
+        "open": {
+          "weight": 2,
+          "truth": false
+        },
+        "price": {
+          "weight": 1,
+          "truth": false
+        }
+      }
+    },
+    {
+      "id": "d08_harvester",
+      "headline": "A Tractor for the State Farm",
+      "byline": "A. Demchenko",
+      "interest": 7,
+      "text": "{E:veteran|Zaozyorny state farm has received its first tractor. Nikolai Ivanovich Tkach took the wheel.} It was A. I. {V:mel|Melnik} who persuaded him to train as a tractor driver.\n\n{E:plan|This year the farm met its grain plan to exactly 100 per cent}, with a gross harvest of {V:crop|4,200} tonnes.\n\nDelegates from the next village have asked the district executive committee for the use of the tractor in spring. A decision will wait until they form a collective farm.",
+      "violations": {
+        "crop": {
+          "rule": "figures",
+          "severity": 1
+        },
+        "mel": {
+          "rule": "persons",
+          "severity": 2
+        }
+      },
+      "essentials": {
+        "veteran": {
+          "weight": 2,
+          "truth": false
+        },
+        "plan": {
+          "weight": 1,
+          "truth": false
+        }
+      }
+    },
+    {
+      "id": "d08_kama",
+      "headline": "Perch from the Kama",
+      "byline": "Yu. Karpenko",
+      "interest": 7,
+      "text": "{E:win|The Zaton ice-fishing team took second place at an inter-regional competition held last week on the river Kama.} The ice there formed three weeks before ours.\n\nThe team's best was the lathe operator Pyotr Laptev, who caught twenty-six perch in three hours. First place went to the team of military unit {V:unit|52618}, led by Warrant Officer V. Gusev.\n\n{E:next|In February the Zaton anglers will host the competition themselves.}",
+      "violations": {
+        "unit": {
+          "rule": "closed_sites",
+          "severity": 1
+        }
+      },
+      "essentials": {
+        "win": {
+          "weight": 2,
+          "truth": false
+        },
+        "next": {
+          "weight": 1,
+          "truth": false
+        }
+      },
+      "alternative": {
+        "headline": "Books on Runners",
+        "byline": "From our correspondents",
+        "text": "{E:win|The city Komsomol committee is sending three travelling libraries into the district.} Factory school pupils built bookcases on runners. Military unit {V:unit|52618} donated arithmetic and geography books.\n\nThe first crate also holds letters. Village readers want accounts of how other districts organise collective farms.\n\n{E:next|In December the librarians will visit every rural reading room in the district.}"
+      }
+    },
+    {
+      "id": "d08_milkmaid",
+      "headline": "Five Thousand from Each",
+      "byline": "T. Remizova",
+      "interest": 6,
+      "text": "{E:record|Anna Ivanovna Zotova, a milkmaid at the Zaozyorny state farm, is the first in the district to get five thousand kilograms of milk from every cow in her group.} Her twenty cows know her by her voice.\n\n{E:trip|In the summer Zotova went on an exchange visit to a farm in Finland} and came back pleased.\n\n\"Their cows are just the same as ours,\" she says. \"But our yields are higher. A cow doesn't care where she stands; what matters to her is who looks after her.\"\n\nThe farm has rewarded Anna Ivanovna with a stay at a sanatorium.",
+      "violations": {},
+      "essentials": {
+        "record": {
+          "weight": 2,
+          "truth": false
+        },
+        "trip": {
+          "weight": 1,
+          "truth": false
+        }
+      },
+      "alternative": {
+        "headline": "After the Papers Were Read",
+        "byline": "From our correspondents",
+        "text": "{E:record|The factory Party cell discussed the first reports of the Industrial Party trial in Moscow.} The chairman proposed reviewing every stoppage recorded since January.\n\nForeman Kopylov brought a cracked pulley from stores. He asked that it be kept out of the furnace until the review was over.\n\n{E:trip|Two workers and an engineer from the next shop were elected to the commission.}"
+      }
+    },
+    {
+      "id": "d08_hockey",
+      "headline": "Khimik Host the Leaders",
+      "byline": "Yu. Karpenko",
+      "interest": 8,
+      "text": "{E:match|On Sunday Khimik host the leaders of the regional league, Energiya of Kamensk.} {E:where|The face-off is at 2 p.m. at the {V:c|Azotkhim} stadium.}\n\nAfter the anniversary match the team went to a short training camp in Sosnovka. The goalkeeper, Igor Shevchuk, is back in the side after injury.\n\n\"We're not used to losing at home,\" says the coach, V. S. Kolesov. \"If we do lose, the {V:sub|censor} will {V:sub|fix} the score.\"\n\n{E:tickets|Tickets cost 30 kopecks at the stadium box office.}",
+      "violations": {
+        "c": {
+          "rule": "silence",
+          "severity": 2
+        },
+        "sub": {
+          "rule": "subtext",
+          "severity": 1
+        }
+      },
+      "essentials": {
+        "match": {
+          "weight": 2,
+          "truth": false
+        },
+        "where": {
+          "weight": 1,
+          "truth": false
+        },
+        "tickets": {
+          "weight": 1,
+          "truth": false
+        }
+      }
+    }
+  ]
+}

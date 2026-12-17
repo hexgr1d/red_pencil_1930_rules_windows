@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "1137c971-c26d-41c1-ad0a-a719cc0094d2",
+  "kind": "audio",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "132dd7cb7d4dedd5",
+  "source": {
+    "original": "/tmp/claude-1000/s/350668336254/scratchpad/p7raw/bed_wind.wav",
+    "author": "Red Pencil team",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "tools/make_sounds.py",
+    "notes": null
+  }
+}

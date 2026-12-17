@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "276a2788-5c40-447e-809e-60f16e35b97f",
+  "kind": "audio",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "31e19ac4cc0c1bfa",
+  "source": {
+    "original": "/tmp/claude-1000/s/350668336254/scratchpad/p7raw/radio_static.wav",
+    "author": "Red Pencil team",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "tools/make_sounds.py",
+    "notes": null
+  }
+}

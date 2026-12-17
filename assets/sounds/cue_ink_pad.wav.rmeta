@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "8ee7b4c2-12d8-4b28-add8-da2b661feda5",
+  "kind": "audio",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "e23b8e725a4f7412",
+  "source": {
+    "original": "/tmp/claude-1000/s/350668336254/scratchpad/p7raw/cue_ink_pad.wav",
+    "author": "Red Pencil team",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "tools/make_sounds.py",
+    "notes": null
+  }
+}

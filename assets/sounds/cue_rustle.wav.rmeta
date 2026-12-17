@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "a62fb398-96fa-4b6e-b9df-b61d26876ffc",
+  "kind": "audio",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "ed9a57b50a1761ca",
+  "source": {
+    "original": "/tmp/claude-1000/s/350668336254/scratchpad/p7raw/cue_rustle.wav",
+    "author": "Red Pencil team",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "tools/make_sounds.py",
+    "notes": null
+  }
+}

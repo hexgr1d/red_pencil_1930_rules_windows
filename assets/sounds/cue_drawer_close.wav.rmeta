@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "e9e1d9c7-9871-4e0f-a4eb-fc504640182f",
+  "kind": "audio",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "b6d663361883549d",
+  "source": {
+    "original": "/tmp/claude-1000/s/350668336254/scratchpad/p7raw/cue_drawer_close.wav",
+    "author": "Red Pencil team",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "tools/make_sounds.py",
+    "notes": null
+  }
+}

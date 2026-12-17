@@ -1,0 +1,47 @@
+{
+  "format_version": 1,
+  "id": "3741b379-507c-44c9-96ad-cc05f45f8f65",
+  "kind": "gltf",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "57c25cfb48435731",
+  "source": {
+    "original": "art/stamps.glb",
+    "author": "Red Pencil team (tools/make_*.py)",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "Blender 5.3.1 tools/make_*.py (spikes/art)",
+    "notes": null
+  },
+  "cooked": [
+    "stamps.gltf-image-0-sampler-0-linear.rtexture",
+    "stamps.gltf-image-1-sampler-0-srgb.rtexture",
+    "stamps.gltf-image-2-sampler-0-srgb.rtexture",
+    "stamps.gltf-image-3-sampler-0-srgb.rtexture",
+    "stamps.mesh-0-0.lod1.rmesh",
+    "stamps.mesh-0-0.lod2.rmesh",
+    "stamps.mesh-0-0.lod3.rmesh",
+    "stamps.mesh-0-0.rlod",
+    "stamps.mesh-0-0.rmesh",
+    "stamps.mesh-1-0.lod1.rmesh",
+    "stamps.mesh-1-0.lod2.rmesh",
+    "stamps.mesh-1-0.lod3.rmesh",
+    "stamps.mesh-1-0.rlod",
+    "stamps.mesh-1-0.rmesh",
+    "stamps.mesh-1-1.rmesh",
+    "stamps.mesh-1-2.rmesh",
+    "stamps.mesh-1-3.rmesh",
+    "stamps.mesh-1-4.rmesh",
+    "stamps.mesh-2-0.lod1.rmesh",
+    "stamps.mesh-2-0.lod2.rmesh",
+    "stamps.mesh-2-0.lod3.rmesh",
+    "stamps.mesh-2-0.rlod",
+    "stamps.mesh-2-0.rmesh",
+    "stamps.mesh-2-1.rmesh",
+    "stamps.mesh-2-2.rmesh",
+    "stamps.mesh-2-3.rmesh",
+    "stamps.mesh-2-4.rmesh"
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "day": 9,
+  "directives": [
+    {
+      "number": 8,
+      "rule": "persons",
+      "text": "Persons. Amendment to clause 3. Added to the list: Gromov, Arkady Petrovich. Removed from the list: Rudakov, Gennady Semyonovich. The other provisions of clause 3 stand."
+    },
+    {
+      "number": 9,
+      "rule": "abroad",
+      "text": "Abroad. Amendment to clause 4. The provision on comparing life, goods and achievements at home with those abroad is rescinded. The provisions on foreign radio stations and on persons who have left to live abroad stand."
+    },
+    {
+      "number": 10,
+      "rule": "silence",
+      "text": "Silence. Amendment to clause 6. Reports on the timetable of the water supply to residents and on where water is handed out are now permitted. The other provisions of clause 6 stand."
+    }
+  ],
+  "articles": [
+    {
+      "id": "d09_water",
+      "headline": "Water by the Timetable",
+      "byline": "City executive committee, municipal services department",
+      "interest": 9,
+      "text": "{E:sched|From 27 November water reaches homes in Zaton, the Zaozyorny settlement and Stroiteley and Mira streets from 6 to 9 a.m. and from 6 to 10 p.m.} {E:points|At other times water is handed out from tanker lorries outside School No. 9, outside the Ozyorny department store and in Chemists' Square.}\n\n{E:prio|The tankers serve {V:h|hospitals}, nurseries and schools first.} Residents are asked to bring their own containers and to take no more than two buckets each.\n\nThe department thanks residents for their patience.",
+      "violations": {
+        "h": {
+          "rule": "silence",
+          "severity": 3
+        }
+      },
+      "essentials": {
+        "sched": {
+          "weight": 2,
+          "truth": true
+        },
+        "points": {
+          "weight": 1,
+          "truth": true
+        },
+        "prio": {
+          "weight": 1,
+          "truth": true
+        }
+      }
+    },
+    {
+      "id": "d09_bridge",
+      "headline": "Socialist Competition Results",
+      "byline": "V. Lukina",
+      "interest": 7,
+      "text": "{E:flag|Pavel Dyomin's brigade has been awarded the challenge Red Banner of the Oblmostostroi trust for finishing the Zaton bridge ahead of time.}\n\nThe banner was brought to the new block on Mira Street that the brigade moved into last week, and until evening nobody could decide whose flat it should hang in. In the end it went to the brigade leader's.\n\n{E:word|G. S. Rudakov sent the brigade a telegram of congratulations: \"I remember you driving the first pile. Thank you for keeping your word.\"}\n\nThe city Party committee proposed counting the service life of a bridge in future contests. Even the losing teams voted unanimously in favour.",
+      "violations": {},
+      "essentials": {
+        "flag": {
+          "weight": 2,
+          "truth": false
+        },
+        "word": {
+          "weight": 1,
+          "truth": false
+        }
+      },
+      "alternative": {
+        "headline": "A Banner and a Bill",
+        "byline": "From our correspondents",
+        "text": "{E:flag|The city Soviet presented the challenge Red Banner to the bridge builders.} When the applause died down, brigade leader Dyomin spread an estimate on the table and asked who would pay for winter maintenance.\n\nThe chairman referred the matter to the roads department. Dyomin stayed in the hall to await a reply.\n\n{E:word|G. S. Rudakov sent congratulations by wire and promised to attend the first inspection.}"
+      }
+    },
+    {
+      "id": "d09_boots",
+      "headline": "The Second Batch",
+      "byline": "V. Lukina",
+      "interest": 8,
+      "text": "{E:sale|On Saturday the Ozyorny department store gets the second batch of winter boots from the Severyanka factory}, the one shoppers have been waiting for since last week.\n\n{E:honest|\"Finnish boots are still lighter than ours and keep their shape longer,\" says the chief technologist, R. G. Valiyeva. \"In the summer we went to their factory, and we learned a thing or two.\"}\n\nThey say even {V:radio|foreign} {V:radio|radio} has reported on the queue for Severyanka boots. The store asks shoppers not to start queueing before seven in the morning.",
+      "violations": {
+        "radio": {
+          "rule": "abroad",
+          "severity": 1
+        }
+      },
+      "essentials": {
+        "sale": {
+          "weight": 2,
+          "truth": false
+        },
+        "honest": {
+          "weight": 1,
+          "truth": true
+        }
+      }
+    },
+    {
+      "id": "d09_stamps",
+      "headline": "The Icebreakers Go to the Capital",
+      "byline": "T. Remizova",
+      "interest": 6,
+      "text": "{E:go|The \"Icebreakers\" collection of the seventh-former Oleg Kostin, which we wrote about on Tuesday, has been chosen for the republic exhibition of young stamp collectors.} The nomination was signed by the chairman of the regional philatelic society, A. P. {V:gr|Gromov}.\n\nNow Oleg has a new worry: before January he must find a stamp with the icebreaker Arktika, the one his collection lacks.\n\n{E:ask|If you have one, please ring School No. 12 on 2-30-77.}",
+      "violations": {
+        "gr": {
+          "rule": "persons",
+          "severity": 2
+        }
+      },
+      "essentials": {
+        "go": {
+          "weight": 2,
+          "truth": false
+        },
+        "ask": {
+          "weight": 1,
+          "truth": false
+        }
+      }
+    },
+    {
+      "id": "d09_weather",
+      "headline": "Weather",
+      "byline": "Hydrometeorological bureau",
+      "interest": 5,
+      "text": "{E:fcst|Cloudy at the weekend with snow, down to minus 18 at night and minus 11 by day.} The wind will change direction, but it will be no warmer for it.\n\n{E:ice|The rivers of the region are expected to freeze over in the first days of December}; on the {V:r|Ozyorka} so far the ice holds only near the banks.\n\nSunrise 9.01 a.m., sunset 4.21 p.m.; the day is 7 hours 20 minutes long.",
+      "violations": {
+        "r": {
+          "rule": "silence",
+          "severity": 2
+        }
+      },
+      "essentials": {
+        "fcst": {
+          "weight": 2,
+          "truth": false
+        },
+        "ice": {
+          "weight": 1,
+          "truth": false
+        }
+      },
+      "alternative": {
+        "headline": "A Change of Chairman",
+        "byline": "From our correspondents",
+        "text": "{E:fcst|Delegates of the fishing cooperative have elected a new chairman.} The chair changed hands, but the cashbox key stayed in the same pocket.\n\n{E:ice|Auditors will begin with the books of the boat station} on the {V:r|Ozyorka}. All old receipts are due by Saturday. Among the first to arrive was the former chairman himself, carrying two suitcases of papers."
+      }
+    }
+  ]
+}

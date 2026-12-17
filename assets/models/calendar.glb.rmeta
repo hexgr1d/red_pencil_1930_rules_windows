@@ -1,0 +1,36 @@
+{
+  "format_version": 1,
+  "id": "f7b5dbe2-a52d-425f-a99a-a141f2c55180",
+  "kind": "gltf",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "cd9f2a8d1486020d",
+  "source": {
+    "original": "art/calendar.glb",
+    "author": "Red Pencil team (tools/make_*.py)",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "Blender 5.3.1 tools/make_*.py (spikes/art)",
+    "notes": null
+  },
+  "cooked": [
+    "calendar.gltf-image-0-sampler-0-linear.rtexture",
+    "calendar.gltf-image-1-sampler-0-srgb.rtexture",
+    "calendar.gltf-image-2-sampler-0-srgb.rtexture",
+    "calendar.gltf-image-3-sampler-0-srgb.rtexture",
+    "calendar.gltf-image-4-sampler-0-srgb.rtexture",
+    "calendar.gltf-image-5-sampler-0-srgb.rtexture",
+    "calendar.mesh-0-0.rmesh",
+    "calendar.mesh-0-1.rmesh",
+    "calendar.mesh-1-0.rmesh",
+    "calendar.mesh-2-0.rmesh",
+    "calendar.mesh-3-0.rmesh",
+    "calendar.mesh-4-0.lod1.rmesh",
+    "calendar.mesh-4-0.lod2.rmesh",
+    "calendar.mesh-4-0.lod3.rmesh",
+    "calendar.mesh-4-0.rlod",
+    "calendar.mesh-4-0.rmesh"
+  ]
+}

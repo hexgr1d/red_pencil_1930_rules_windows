@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "20464047-85ec-4676-9249-a759d27927b9",
+  "kind": "font",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "640a53b22bc50f16",
+  "source": {
+    "original": "/usr/share/fonts/liberation/LiberationMono-Regular.ttf",
+    "author": "Red Hat, Inc. / Google",
+    "license": "OFL-1.1",
+    "url": "https://github.com/liberationfonts/liberation-fonts",
+    "generator": null,
+    "notes": null
+  }
+}

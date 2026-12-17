@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "60bde112-257c-47bb-9c8e-a56e0eddae8c",
+  "kind": "font",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "60c9be14fff56c38",
+  "source": {
+    "original": "/usr/share/fonts/liberation/LiberationSerif-Bold.ttf",
+    "author": "Red Hat, Inc. / Google",
+    "license": "OFL-1.1",
+    "url": "https://github.com/liberationfonts/liberation-fonts",
+    "generator": null,
+    "notes": null
+  }
+}

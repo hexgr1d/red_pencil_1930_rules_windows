@@ -1,0 +1,32 @@
+{
+  "format_version": 1,
+  "id": "009d910e-9509-4153-b640-a181e13aff33",
+  "kind": "gltf",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "5863359e55ffcab8",
+  "source": {
+    "original": "art/s8_tea.glb",
+    "author": "Red Pencil team (tools/make_*.py)",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "Blender 5.3.1 tools/make_*.py (spikes/art)",
+    "notes": null
+  },
+  "cooked": [
+    "s8_tea.gltf-image-0-sampler-0-linear.rtexture",
+    "s8_tea.gltf-image-1-sampler-0-srgb.rtexture",
+    "s8_tea.mesh-0-0.rmesh",
+    "s8_tea.mesh-1-0.rmesh",
+    "s8_tea.mesh-1-1.lod1.rmesh",
+    "s8_tea.mesh-1-1.lod2.rmesh",
+    "s8_tea.mesh-1-1.lod3.rmesh",
+    "s8_tea.mesh-1-1.rlod",
+    "s8_tea.mesh-1-1.rmesh",
+    "s8_tea.mesh-2-0.rmesh",
+    "s8_tea.mesh-2-1.rmesh",
+    "s8_tea.mesh-3-0.rmesh"
+  ]
+}

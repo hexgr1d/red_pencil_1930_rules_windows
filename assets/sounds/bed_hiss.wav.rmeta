@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "2a289833-6817-4a23-9bc4-6a47dffd8474",
+  "kind": "audio",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "dae30d727b458fbc",
+  "source": {
+    "original": "/tmp/claude-1000/s/350668336254/scratchpad/p7raw/bed_hiss.wav",
+    "author": "Red Pencil team",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "tools/make_sounds.py",
+    "notes": null
+  }
+}

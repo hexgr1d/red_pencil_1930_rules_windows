@@ -1,0 +1,41 @@
+{
+  "format_version": 1,
+  "id": "a1fca26d-4a6d-4494-9aed-8137502101a1",
+  "kind": "gltf",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "bed751a457e513c9",
+  "source": {
+    "original": "art/wall_clock.glb",
+    "author": "Red Pencil team (tools/make_*.py)",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "Blender 5.3.1 tools/make_*.py (spikes/art)",
+    "notes": null
+  },
+  "cooked": [
+    "wall_clock.gltf-image-0-sampler-0-linear.rtexture",
+    "wall_clock.gltf-image-1-sampler-0-srgb.rtexture",
+    "wall_clock.gltf-image-2-sampler-0-srgb.rtexture",
+    "wall_clock.gltf-image-3-sampler-0-srgb.rtexture",
+    "wall_clock.mesh-0-0.lod1.rmesh",
+    "wall_clock.mesh-0-0.lod2.rmesh",
+    "wall_clock.mesh-0-0.lod3.rmesh",
+    "wall_clock.mesh-0-0.rlod",
+    "wall_clock.mesh-0-0.rmesh",
+    "wall_clock.mesh-1-0.rmesh",
+    "wall_clock.mesh-2-0.lod1.rmesh",
+    "wall_clock.mesh-2-0.lod2.rmesh",
+    "wall_clock.mesh-2-0.lod3.rmesh",
+    "wall_clock.mesh-2-0.rlod",
+    "wall_clock.mesh-2-0.rmesh",
+    "wall_clock.mesh-3-0.rmesh",
+    "wall_clock.mesh-4-0.lod1.rmesh",
+    "wall_clock.mesh-4-0.lod2.rmesh",
+    "wall_clock.mesh-4-0.lod3.rmesh",
+    "wall_clock.mesh-4-0.rlod",
+    "wall_clock.mesh-4-0.rmesh"
+  ]
+}

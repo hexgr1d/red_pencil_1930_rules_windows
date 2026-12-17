@@ -1,0 +1,28 @@
+{
+  "format_version": 1,
+  "id": "d3195012-cc36-4e0b-9c86-a312fa02caec",
+  "kind": "gltf",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "7d185f1554c20614",
+  "source": {
+    "original": "art/poster_safety.glb",
+    "author": "Red Pencil team (tools/make_*.py)",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "Blender 5.3.1 tools/make_*.py (spikes/art)",
+    "notes": null
+  },
+  "cooked": [
+    "poster_safety.gltf-image-0-sampler-0-srgb.rtexture",
+    "poster_safety.gltf-image-1-sampler-0-linear.rtexture",
+    "poster_safety.gltf-image-2-sampler-0-srgb.rtexture",
+    "poster_safety.gltf-image-3-sampler-0-srgb.rtexture",
+    "poster_safety.mesh-0-0.rmesh",
+    "poster_safety.mesh-1-0.rmesh",
+    "poster_safety.mesh-2-0.rmesh",
+    "poster_safety.mesh-2-1.rmesh"
+  ]
+}

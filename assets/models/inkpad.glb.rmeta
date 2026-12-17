@@ -1,0 +1,29 @@
+{
+  "format_version": 1,
+  "id": "c82fbcc8-c2f3-4505-8732-044c9a828cc3",
+  "kind": "gltf",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "4f7997bb1ba5f9ab",
+  "source": {
+    "original": "art/inkpad.glb",
+    "author": "Red Pencil team (tools/make_*.py)",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "Blender 5.3.1 tools/make_*.py (spikes/art)",
+    "notes": null
+  },
+  "cooked": [
+    "inkpad.gltf-image-0-sampler-0-linear.rtexture",
+    "inkpad.gltf-image-1-sampler-0-srgb.rtexture",
+    "inkpad.gltf-image-2-sampler-0-srgb.rtexture",
+    "inkpad.gltf-image-3-sampler-0-linear.rtexture",
+    "inkpad.gltf-image-4-sampler-0-srgb.rtexture",
+    "inkpad.mesh-0-0.rmesh",
+    "inkpad.mesh-0-1.rmesh",
+    "inkpad.mesh-1-0.rmesh",
+    "inkpad.mesh-1-1.rmesh"
+  ]
+}

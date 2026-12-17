@@ -1,0 +1,28 @@
+{
+  "format_version": 1,
+  "id": "1cf7fefb-5f97-4239-9b6f-cd330d807871",
+  "kind": "gltf",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "149f068c9045aed7",
+  "source": {
+    "original": "art/poster_paper.glb",
+    "author": "Red Pencil team (tools/make_*.py)",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "Blender 5.3.1 tools/make_*.py (spikes/art)",
+    "notes": null
+  },
+  "cooked": [
+    "poster_paper.gltf-image-0-sampler-0-srgb.rtexture",
+    "poster_paper.gltf-image-1-sampler-0-linear.rtexture",
+    "poster_paper.gltf-image-2-sampler-0-srgb.rtexture",
+    "poster_paper.gltf-image-3-sampler-0-srgb.rtexture",
+    "poster_paper.mesh-0-0.rmesh",
+    "poster_paper.mesh-1-0.rmesh",
+    "poster_paper.mesh-2-0.rmesh",
+    "poster_paper.mesh-2-1.rmesh"
+  ]
+}

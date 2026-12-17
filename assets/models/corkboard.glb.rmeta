@@ -1,0 +1,38 @@
+{
+  "format_version": 1,
+  "id": "b8915bfb-68b6-4dda-97ab-147ff065ed69",
+  "kind": "gltf",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "bd3b1063182fd0a0",
+  "source": {
+    "original": "art/corkboard.glb",
+    "author": "Red Pencil team (tools/make_*.py)",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "Blender 5.3.1 tools/make_*.py (spikes/art)",
+    "notes": null
+  },
+  "cooked": [
+    "corkboard.gltf-image-0-sampler-0-linear.rtexture",
+    "corkboard.gltf-image-1-sampler-0-srgb.rtexture",
+    "corkboard.gltf-image-2-sampler-0-linear.rtexture",
+    "corkboard.gltf-image-3-sampler-0-srgb.rtexture",
+    "corkboard.gltf-image-4-sampler-0-srgb.rtexture",
+    "corkboard.gltf-image-5-sampler-0-linear.rtexture",
+    "corkboard.gltf-image-6-sampler-0-srgb.rtexture",
+    "corkboard.gltf-image-7-sampler-0-srgb.rtexture",
+    "corkboard.mesh-0-0.rmesh",
+    "corkboard.mesh-1-0.rmesh",
+    "corkboard.mesh-2-0.rmesh",
+    "corkboard.mesh-3-0.rmesh",
+    "corkboard.mesh-3-1.rmesh",
+    "corkboard.mesh-4-0.lod1.rmesh",
+    "corkboard.mesh-4-0.lod2.rmesh",
+    "corkboard.mesh-4-0.lod3.rmesh",
+    "corkboard.mesh-4-0.rlod",
+    "corkboard.mesh-4-0.rmesh"
+  ]
+}

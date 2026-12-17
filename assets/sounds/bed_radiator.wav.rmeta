@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "0ba07610-b777-4128-a596-7c28ab064fcc",
+  "kind": "audio",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "a821ae3366639691",
+  "source": {
+    "original": "/tmp/claude-1000/s/350668336254/scratchpad/p7raw/bed_radiator.wav",
+    "author": "Red Pencil team",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "tools/make_sounds.py",
+    "notes": null
+  }
+}

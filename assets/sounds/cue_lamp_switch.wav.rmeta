@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "f476a1d5-17e3-4402-a039-e795fab86834",
+  "kind": "audio",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "34ca1e1edc5308a0",
+  "source": {
+    "original": "/tmp/claude-1000/s/350668336254/scratchpad/p7raw/cue_lamp_switch.wav",
+    "author": "Red Pencil team",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "tools/make_sounds.py",
+    "notes": null
+  }
+}

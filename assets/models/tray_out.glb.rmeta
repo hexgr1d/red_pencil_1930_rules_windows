@@ -1,0 +1,32 @@
+{
+  "format_version": 1,
+  "id": "82ab8973-fcda-4f85-98cb-dd5473f6e01d",
+  "kind": "gltf",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "1fb1c8c305afe152",
+  "source": {
+    "original": "art/tray_out.glb",
+    "author": "Red Pencil team (tools/make_*.py)",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "Blender 5.3.1 tools/make_*.py (spikes/art)",
+    "notes": null
+  },
+  "cooked": [
+    "tray_out.gltf-image-0-sampler-0-srgb.rtexture",
+    "tray_out.gltf-image-1-sampler-0-srgb.rtexture",
+    "tray_out.gltf-image-2-sampler-0-srgb.rtexture",
+    "tray_out.gltf-image-3-sampler-0-srgb.rtexture",
+    "tray_out.mesh-0-0.lod1.rmesh",
+    "tray_out.mesh-0-0.lod2.rmesh",
+    "tray_out.mesh-0-0.lod3.rmesh",
+    "tray_out.mesh-0-0.rlod",
+    "tray_out.mesh-0-0.rmesh",
+    "tray_out.mesh-0-1.rmesh",
+    "tray_out.mesh-1-0.rmesh",
+    "tray_out.mesh-1-1.rmesh"
+  ]
+}

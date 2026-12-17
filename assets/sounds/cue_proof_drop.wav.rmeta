@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "8273bd39-d405-4b80-8134-55495ae0e4f6",
+  "kind": "audio",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "152c8e5c977c2712",
+  "source": {
+    "original": "/tmp/claude-1000/s/350668336254/scratchpad/p7raw/cue_proof_drop.wav",
+    "author": "Red Pencil team",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "tools/make_sounds.py",
+    "notes": null
+  }
+}

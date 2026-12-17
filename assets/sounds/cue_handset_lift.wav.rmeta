@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "9d2a0104-c531-4c11-9cb4-8fb56feea8d1",
+  "kind": "audio",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "8579c49930898df5",
+  "source": {
+    "original": "/tmp/claude-1000/s/350668336254/scratchpad/p7raw/cue_handset_lift.wav",
+    "author": "Red Pencil team",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "tools/make_sounds.py",
+    "notes": null
+  }
+}

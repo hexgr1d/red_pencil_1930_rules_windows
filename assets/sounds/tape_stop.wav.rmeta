@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "f2dafb08-3555-42a0-9fe6-35e4c417964e",
+  "kind": "audio",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "43a58d38ecae9f42",
+  "source": {
+    "original": "/tmp/claude-1000/s/350668336254/scratchpad/p7raw/tape_stop.wav",
+    "author": "Red Pencil team",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "tools/make_sounds.py",
+    "notes": null
+  }
+}

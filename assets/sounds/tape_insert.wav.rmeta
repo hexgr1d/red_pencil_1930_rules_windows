@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "bf8ce5b9-900e-4ed1-b30f-1cfcf108d417",
+  "kind": "audio",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "a075bcdaf5de0ca1",
+  "source": {
+    "original": "/tmp/claude-1000/s/350668336254/scratchpad/p7raw/tape_insert.wav",
+    "author": "Red Pencil team",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "tools/make_sounds.py",
+    "notes": null
+  }
+}

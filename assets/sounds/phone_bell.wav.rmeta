@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "66872c67-f8f8-4740-962e-f7d1dc3d07e3",
+  "kind": "audio",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "ea31985429621989",
+  "source": {
+    "original": "/tmp/claude-1000/s/350668336254/scratchpad/p7raw/phone_bell.wav",
+    "author": "Red Pencil team",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "tools/make_sounds.py",
+    "notes": null
+  }
+}

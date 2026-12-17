@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "7c207ae8-2cf8-48a5-aa39-59eec3a7d234",
+  "kind": "audio",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "32ef074c95798ac8",
+  "source": {
+    "original": "/tmp/claude-1000/s/350668336254/scratchpad/p7raw/cue_handset_down.wav",
+    "author": "Red Pencil team",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "tools/make_sounds.py",
+    "notes": null
+  }
+}

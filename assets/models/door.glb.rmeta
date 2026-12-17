@@ -1,0 +1,38 @@
+{
+  "format_version": 1,
+  "id": "6bb2738b-54ed-428a-b6ae-b49f30c2e922",
+  "kind": "gltf",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "61fe67762e2d30fb",
+  "source": {
+    "original": "art/door.glb",
+    "author": "Red Pencil team (tools/make_*.py)",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "Blender 5.3.1 tools/make_*.py (spikes/art)",
+    "notes": null
+  },
+  "cooked": [
+    "door.gltf-image-0-sampler-0-linear.rtexture",
+    "door.gltf-image-1-sampler-0-srgb.rtexture",
+    "door.gltf-image-2-sampler-0-linear.rtexture",
+    "door.gltf-image-3-sampler-0-srgb.rtexture",
+    "door.mesh-0-0.rmesh",
+    "door.mesh-1-0.rmesh",
+    "door.mesh-2-0.rmesh",
+    "door.mesh-3-0.lod1.rmesh",
+    "door.mesh-3-0.lod2.rmesh",
+    "door.mesh-3-0.lod3.rmesh",
+    "door.mesh-3-0.rlod",
+    "door.mesh-3-0.rmesh",
+    "door.mesh-4-0.rmesh",
+    "door.mesh-5-0.lod1.rmesh",
+    "door.mesh-5-0.lod2.rmesh",
+    "door.mesh-5-0.lod3.rmesh",
+    "door.mesh-5-0.rlod",
+    "door.mesh-5-0.rmesh"
+  ]
+}

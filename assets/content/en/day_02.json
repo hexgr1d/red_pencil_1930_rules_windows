@@ -1,0 +1,130 @@
+{
+  "day": 2,
+  "directives": [
+    {
+      "number": 2,
+      "rule": "figures",
+      "text": "Figures. The following may not appear in open print: any failure to meet a plan or pledge expressed in figures, percentages included; the number of persons injured in accidents, road accidents and mishaps; the number of persons taken ill; absolute figures for the gross harvest."
+    }
+  ],
+  "articles": [
+    {
+      "id": "d02_harvest",
+      "headline": "District Committee Calls for Harvest Report",
+      "byline": "V. Lukina",
+      "interest": 8,
+      "text": "{E:done|Zaozyorny state farm was the last in the district to finish lifting its potatoes}, with the plan fulfilled to {V:plan|71} per cent. {E:rain|It rained all September, the machines bogged down in the furrows, and half the field had to be picked by hand.} Students from the technical college and workers from Azotkhim came out to help.\n\nIn all, {V:crop|3,100} tonnes of potatoes have gone into store.\n\n\"Half the crop was lifted by hand,\" says the farm director, N. F. Glushko. \"But the seed stock is in, every sack of it. We will not be starting from nothing in the spring.\"\n\nThe district Party committee has summoned both director and pickers to report.",
+      "violations": {
+        "plan": {
+          "rule": "figures",
+          "severity": 2
+        },
+        "crop": {
+          "rule": "figures",
+          "severity": 1
+        }
+      },
+      "essentials": {
+        "done": {
+          "weight": 2,
+          "truth": false
+        },
+        "rain": {
+          "weight": 1,
+          "truth": true
+        }
+      }
+    },
+    {
+      "id": "d02_ice",
+      "headline": "Beware: Black Ice",
+      "byline": "From the traffic police",
+      "interest": 6,
+      "text": "{E:ice|The first frosts have brought black ice to the city streets.} In the past week there were eleven road accidents, and {V:hurt|seven} people were injured. The worst spot is the slope by the gate of PO Box {V:site|A-1172} on {V:site|Zavodskaya} Street, where four cars collided in three days.\n\n{E:advice|Traffic inspectors ask drivers to slow down and not to overtake on slopes, and ask pedestrians to cross only at crossings.}\n\nThe road service promises to sand the slopes every morning, and volunteer patrols are on duty outside the schools.",
+      "violations": {
+        "hurt": {
+          "rule": "figures",
+          "severity": 1
+        },
+        "site": {
+          "rule": "closed_sites",
+          "severity": 2
+        }
+      },
+      "essentials": {
+        "ice": {
+          "weight": 1,
+          "truth": false
+        },
+        "advice": {
+          "weight": 2,
+          "truth": false
+        }
+      }
+    },
+    {
+      "id": "d02_school47",
+      "headline": "Number 47 Comes First",
+      "byline": "T. Remizova",
+      "interest": 7,
+      "text": "{E:win|The team from Secondary School No. 47 has taken first place} in the regional Young Chemists' Olympiad. Five ninth-formers beat their rivals from thirty-two schools.\n\nThey were coached by their chemistry teacher, M. A. Kornilova. The school's chemistry club is in its ninth year, and the works laboratory at Azotkhim supplies the reagents for its experiments.\n\n\"At the Olympiad we got a problem about purifying river water,\" says the team captain, Sasha Timokhin. \"We were the first to solve it.\"\n\n{E:next|In January the team goes on to the republic Olympiad.}",
+      "violations": {},
+      "essentials": {
+        "win": {
+          "weight": 2,
+          "truth": false
+        },
+        "next": {
+          "weight": 1,
+          "truth": false
+        }
+      },
+      "alternative": {
+        "headline": "A Letter from Turksib",
+        "byline": "From our correspondents",
+        "text": "{E:win|Local railwaymen have heard from their comrades building the Turkestan–Siberia railway.} The two sections met in spring. Our Semyon Klyuyev kept the brass number plate from his wheelbarrow.\n\n“I’ll send the picture of us at the last rail once the photographer makes a second print. The union took the first for the club.”\n\n{E:next|The letter will be read at Sunday’s railway meeting.}"
+      }
+    },
+    {
+      "id": "d02_recipe",
+      "headline": "Ozyorka Sauerkraut",
+      "byline": "Ye. Belykh, cook",
+      "interest": 5,
+      "text": "This year the cabbages travelled over rough roads, and some of the heads are bruised. No matter: they will do for pickling.\n\n{E:recipe|For 10 kilograms of cabbage take 2 kilograms of carrots, 250 grams of salt and a glass of cranberries.} Shred the cabbage, grate the carrots, rub it all with the salt until the juice runs, and pack it tightly into an enamel bucket or a tub.\n\nKeep it somewhere warm for three days, and every day prick it to the bottom with a birch stick to let the gas out. Then put it out in the cold.\n\n{E:tip|If you have no cranberries, use Antonovka apples cut into quarters.}",
+      "violations": {},
+      "essentials": {
+        "recipe": {
+          "weight": 2,
+          "truth": false
+        },
+        "tip": {
+          "weight": 1,
+          "truth": false
+        }
+      },
+      "alternative": {
+        "headline": "Whose Grain Is It?",
+        "byline": "From our correspondents",
+        "text": "{E:recipe|The district procurement commission has withdrawn an order for Lipki village to deliver its grain a second time.}\n\nA whole page was missing from the depot ledger. Carter Kostin produced a receipt from the lining of his cap. Its number led the clerk to the page, filed with another village’s returns.\n\n{E:tip|The commission ordered a copy of each day’s returns posted beside the scales.}"
+      }
+    },
+    {
+      "id": "d02_bridge",
+      "headline": "The Ozyorka Bridge Is Open",
+      "byline": "Our correspondent",
+      "interest": 7,
+      "text": "{E:open|Traffic began to cross the new bridge over the Ozyorka at Zaton yesterday.} The red ribbon was cut by G. S. Rudakov, First Secretary of the regional Party committee.\n\nThe 320-metre bridge took two and a half years to build. Zaton no longer has to go round by the dam to reach the city: {E:bus|from Monday the No. 7 bus will run straight across the bridge, and the trip to the centre will take fifteen minutes instead of forty.}\n\nThe old ferry, which served the river for half a century, will be laid up for good at the landing stage. Its last captain, F. I. Smetanin, promises to paint it himself every spring.",
+      "violations": {},
+      "essentials": {
+        "open": {
+          "weight": 2,
+          "truth": false
+        },
+        "bus": {
+          "weight": 1,
+          "truth": false
+        }
+      }
+    }
+  ]
+}

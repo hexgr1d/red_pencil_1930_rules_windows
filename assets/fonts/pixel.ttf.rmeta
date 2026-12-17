@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "13578b6e-719a-495d-a699-3b66cadf07f2",
+  "kind": "font",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "10aa1c74338009c0",
+  "source": {
+    "original": "generator:font",
+    "author": null,
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "rusting font",
+    "notes": "preset pixel"
+  }
+}

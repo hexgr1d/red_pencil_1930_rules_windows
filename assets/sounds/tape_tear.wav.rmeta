@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "5dee7053-e0c4-457e-b132-0e86073c3efc",
+  "kind": "audio",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "2d3164a9c1fe0a9e",
+  "source": {
+    "original": "/tmp/claude-1000/s/350668336254/scratchpad/p7raw/tape_tear.wav",
+    "author": "Red Pencil team",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "tools/make_sounds.py",
+    "notes": null
+  }
+}

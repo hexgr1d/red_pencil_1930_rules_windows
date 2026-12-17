@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "c264fb04-a13d-47b1-9439-1f99f67db49e",
+  "kind": "audio",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "e7149e5b762e3055",
+  "source": {
+    "original": "/tmp/claude-1000/s/350668336254/scratchpad/p7raw/radio_waltz.wav",
+    "author": "Red Pencil team",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "tools/make_sounds.py",
+    "notes": null
+  }
+}

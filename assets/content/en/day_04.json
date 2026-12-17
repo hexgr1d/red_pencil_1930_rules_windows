@@ -1,0 +1,135 @@
+{
+  "day": 4,
+  "directives": [
+    {
+      "number": 4,
+      "rule": "abroad",
+      "text": "Abroad. The following are not permitted: any comparison of life, goods or achievements at home with those abroad that favours abroad; any reference to broadcasts by foreign radio stations; any mention of persons who have left to live abroad, or of their works."
+    }
+  ],
+  "articles": [
+    {
+      "id": "d04_boots",
+      "headline": "Boots from Severyanka",
+      "byline": "V. Lukina",
+      "interest": 8,
+      "text": "{E:sale|On Saturday the Ozyorny department store starts selling winter boots from the Severyanka factory.} They are lined with real sheepskin, have warm soles and come in three colours. {E:price|The price is 68 roubles.}\n\nThe factory spent the whole year developing the model. {E:honest|\"We are still a long way {V:cmp|behind} the {V:cmp|imported} ones,\" admits the chief technologist, R. G. Valiyeva. \"But every batch is better than the last, and this year we have half as many rejects.\"}\n\nThe first batch went to the city's enterprises without ever reaching the counter: the store will get the second.",
+      "violations": {
+        "cmp": {
+          "rule": "abroad",
+          "severity": 1
+        }
+      },
+      "essentials": {
+        "sale": {
+          "weight": 2,
+          "truth": false
+        },
+        "price": {
+          "weight": 1,
+          "truth": false
+        },
+        "honest": {
+          "weight": 1,
+          "truth": true
+        }
+      }
+    },
+    {
+      "id": "d04_jazz",
+      "headline": "Debate on the Five-Year Plan",
+      "byline": "Our correspondent",
+      "interest": 7,
+      "text": "{E:concert|On Saturday the chemists’ club will host a debate on completing the Five-Year Plan in four years.} The district committee proposes to discuss a report on construction that many know from {V:radio|foreign} {V:radio|broadcasts}.\n\nThe factory Party secretary will speak first. His opponent, fitter Pakhomov, brought two charts to our office. On one the shop is running. On the other his brigade is still waiting for machines.\n\n{E:tickets|Admission is free. Leave questions in the box by the stage.}",
+      "violations": {
+        "radio": {
+          "rule": "abroad",
+          "severity": 1
+        }
+      },
+      "essentials": {
+        "concert": {
+          "weight": 2,
+          "truth": false
+        },
+        "tickets": {
+          "weight": 1,
+          "truth": false
+        }
+      }
+    },
+    {
+      "id": "d04_lathe",
+      "headline": "Gold for a Lathe",
+      "byline": "A. Demchenko",
+      "interest": 6,
+      "text": "{E:medal|A lathe from the Verkhneozyorsk machine-tool works has won a gold medal at an international exhibition, beating machines from well-known Western firms.}\n\nThe lathe is built entirely from parts made at home. It is as accurate as the best foreign machines and costs a third of the price.\n\nIts designer, G. A. Nesterenko, is twenty-nine and a graduate of our polytechnic.\n\n\"At the exhibition the foreigners were amazed that you can set it up with an ordinary spanner,\" he laughs. \"{E:orders|Now orders for it have come in from nine countries.}\"",
+      "violations": {},
+      "essentials": {
+        "medal": {
+          "weight": 2,
+          "truth": false
+        },
+        "orders": {
+          "weight": 1,
+          "truth": false
+        }
+      },
+      "alternative": {
+        "headline": "Two Plans for One Lathe",
+        "byline": "From our correspondents",
+        "text": "{E:medal|At a production meeting the turners adopted a counterplan for December.} Management had pinned its proposal by the door. The workers chalked theirs on the workshop gates.\n\nBoth sides settled on a figure when the storekeeper produced an invoice for new cutting tools.\n\n{E:orders|Orders for the machine and tractor station will come first.}"
+      }
+    },
+    {
+      "id": "d04_hockey",
+      "headline": "Khimik at Ten",
+      "byline": "Yu. Karpenko",
+      "interest": 7,
+      "text": "{E:match|On Sunday the Khimik bandy club marks its tenth anniversary with a match between its veterans and the present team.} The face-off is at 2 p.m. at the Azotkhim stadium.\n\nThe ball will be struck first by the club's founder, the former chairman of the city executive committee, A. I. {V:mel|Melnik}. Seven veterans of the first team will take the ice.\n\nThe only one missing will be Yuri {V:emig|Volkov}, the highest scorer in the club's history: last year he and his family left to live abroad for good.\n\n{E:tickets|Tickets cost 30 kopecks at the stadium box office}, and club veterans go in free.",
+      "violations": {
+        "mel": {
+          "rule": "persons",
+          "severity": 2
+        },
+        "emig": {
+          "rule": "abroad",
+          "severity": 2
+        }
+      },
+      "essentials": {
+        "match": {
+          "weight": 2,
+          "truth": false
+        },
+        "tickets": {
+          "weight": 1,
+          "truth": false
+        }
+      }
+    },
+    {
+      "id": "d04_hundred",
+      "headline": "A Hundred Is No Limit",
+      "byline": "T. Remizova",
+      "interest": 6,
+      "text": "{E:age|Praskovya Ilyinichna Gulyayeva of Sosnovka has turned a hundred.} The chairman of the village council came to congratulate her, together with the Young Pioneers of the village school and the postman who has brought her paper for forty years.\n\nPraskovya Ilyinichna still lights her own stove, keeps a goat and reads without glasses.\n\n\"When I was a girl I rinsed the washing in the Ozyorka, and the water was so clean you could drink it,\" she remembers. \"{E:secret|The secret of a long life is simple: don't envy and don't be lazy.}\"\n\nShe has five children, fourteen grandchildren and twenty-two great-grandchildren.",
+      "violations": {},
+      "essentials": {
+        "age": {
+          "weight": 2,
+          "truth": false
+        },
+        "secret": {
+          "weight": 1,
+          "truth": false
+        }
+      },
+      "alternative": {
+        "headline": "One Household, One Signature",
+        "byline": "From our correspondents",
+        "text": "In spring the reading room held a public reading of “Dizzy with Success”. Now {E:age|the district executive committee has revised admission to the farming collective in Lipki.}\n\nWidow Prokhorova asked how her farm had joined while she was away visiting her daughter. The minutes showed one signature for the whole street.\n\n{E:secret|Each household will file its own application.}"
+      }
+    }
+  ]
+}

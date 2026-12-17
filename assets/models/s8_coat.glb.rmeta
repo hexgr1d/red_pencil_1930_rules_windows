@@ -1,0 +1,36 @@
+{
+  "format_version": 1,
+  "id": "f108d4bd-f7b3-4872-8fe9-0215d4d3bae6",
+  "kind": "gltf",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "03f68e7112a6d229",
+  "source": {
+    "original": "art/s8_coat.glb",
+    "author": "Red Pencil team (tools/make_*.py)",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "Blender 5.3.1 tools/make_*.py (spikes/art)",
+    "notes": null
+  },
+  "cooked": [
+    "s8_coat.gltf-image-0-sampler-0-linear.rtexture",
+    "s8_coat.gltf-image-1-sampler-0-srgb.rtexture",
+    "s8_coat.gltf-image-2-sampler-0-linear.rtexture",
+    "s8_coat.gltf-image-3-sampler-0-srgb.rtexture",
+    "s8_coat.mesh-0-0.lod1.rmesh",
+    "s8_coat.mesh-0-0.lod2.rmesh",
+    "s8_coat.mesh-0-0.lod3.rmesh",
+    "s8_coat.mesh-0-0.rlod",
+    "s8_coat.mesh-0-0.rmesh",
+    "s8_coat.mesh-0-1.rmesh",
+    "s8_coat.mesh-0-2.lod1.rmesh",
+    "s8_coat.mesh-0-2.lod2.rmesh",
+    "s8_coat.mesh-0-2.lod3.rmesh",
+    "s8_coat.mesh-0-2.rlod",
+    "s8_coat.mesh-0-2.rmesh",
+    "s8_coat.mesh-1-0.rmesh"
+  ]
+}

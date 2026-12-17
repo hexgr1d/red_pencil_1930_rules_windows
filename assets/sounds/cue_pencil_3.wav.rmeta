@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "c58a9f14-7ed2-475c-a2f1-fa04f21fb84a",
+  "kind": "audio",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "ee9f4093eb0551c2",
+  "source": {
+    "original": "/tmp/claude-1000/s/350668336254/scratchpad/p7raw/cue_pencil_3.wav",
+    "author": "Red Pencil team",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "tools/make_sounds.py",
+    "notes": null
+  }
+}

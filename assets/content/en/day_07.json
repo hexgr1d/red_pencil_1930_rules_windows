@@ -1,0 +1,127 @@
+{
+  "day": 7,
+  "directives": [
+    {
+      "number": 6,
+      "rule": "silence",
+      "text": "Silence. Confirming the telephone message of 24 November. The following may not be mentioned in open print: the Azotkhim combine, including its Palace of Culture, its stadium and its departments; the Ozyorka river; the city's drinking water and water mains; hospitals."
+    },
+    {
+      "number": 7,
+      "rule": "mandatory",
+      "text": "Mandatory material. Material marked \"To be published in full\" is printed complete, without cuts or changes. Striking any word of it is not permitted."
+    }
+  ],
+  "articles": [
+    {
+      "id": "d07_statement",
+      "headline": "From the City Executive Committee's Commission",
+      "byline": "Provisional commission of the city executive committee",
+      "interest": 8,
+      "text": "{M:stmt|(To be published in full.) In view of the rumours circulating in the city, the provisional commission of the city executive committee states the following.\n\nDuring the night of 22 to 23 November a brief equipment fault occurred at one of the city's enterprises. The fault was put right within an hour.\n\nThere is not and has not been any danger to the health of the population. Work on the water mains is proceeding as planned. There is no cause for concern.\n\nThe commission calls on residents not to give way to rumour and to trust official information only.}",
+      "violations": {},
+      "essentials": {}
+    },
+    {
+      "id": "d07_sanstation",
+      "headline": "From the Sanitary Station",
+      "byline": "City sanitary and epidemiological station",
+      "interest": 9,
+      "text": "{M:ok|(To be published in full.) The city sanitary station reports that the quality of drinking water in the city mains meets the established standards.}\n\nEditor’s note. Residents are advised to filter {V:w|water} before use.\n\n{E:kitchen|Until the end of the week the canteens of schools and nurseries, except School No. 9, are working on food brought in from outside, and their buffets sell juice and milk.}\n\n{E:phone|Enquiries on 3-07-15, from 8 a.m. to 8 p.m.}",
+      "violations": {
+        "w": {
+          "rule": "silence",
+          "severity": 3
+        }
+      },
+      "essentials": {
+        "kitchen": {
+          "weight": 2,
+          "truth": true
+        },
+        "phone": {
+          "weight": 1,
+          "truth": false
+        }
+      }
+    },
+    {
+      "id": "d07_letter",
+      "headline": "What Not to Worry About?",
+      "byline": "Letter to the editor",
+      "interest": 9,
+      "text": "Dear Editor, {E:seen|the pool is shut, my grandson's school has closed its canteen, and tanker lorries drive up and down the streets.} On Sunday my neighbour was taken to {V:h|hospital}, and nobody will even take a parcel for her.\n\n{E:ask|People say all sorts of things, but the radio says there is no cause for concern. I have trusted the paper for forty years, so I am writing to you. Even {V:sub|accidents} run to {V:sub|plan} in our paper.}\n\nA. F. Kuzmina, Beregovaya Street.",
+      "violations": {
+        "h": {
+          "rule": "silence",
+          "severity": 3
+        },
+        "sub": {
+          "rule": "subtext",
+          "severity": 1
+        }
+      },
+      "essentials": {
+        "seen": {
+          "weight": 2,
+          "truth": true
+        },
+        "ask": {
+          "weight": 1,
+          "truth": false
+        }
+      }
+    },
+    {
+      "id": "d07_wells",
+      "headline": "The Wells of the Old Town",
+      "byline": "B. Yershov, local historian",
+      "interest": 7,
+      "text": "Even in the 1920s Verkhneozyorsk had no {V:w|water mains}. {E:wells|The town lived on forty wells, and each had its owner and its reputation.} The best was the well on what is now Beregovaya Street: the old people said it never clouded, even in the spring flood.\n\n\"What the eye can't see is what you should beware of,\" its last owner, the cooper Zubov, liked to say.\n\nThe well was boarded over in 1928, but the old residents say its timber shaft is still whole: {E:where|it stands in the yard of No. 6 Beregovaya Street, under a plank floor}.",
+      "violations": {
+        "w": {
+          "rule": "silence",
+          "severity": 2
+        }
+      },
+      "essentials": {
+        "wells": {
+          "weight": 2,
+          "truth": false
+        },
+        "where": {
+          "weight": 1,
+          "truth": true
+        }
+      },
+      "alternative": {
+        "headline": "Unsigned Minutes",
+        "byline": "From our correspondents",
+        "text": "{E:wells|The city control commission has called for old minutes from the municipal department.} One record, on acceptance of the {V:w|waterworks}, lists every commissioner. The space for signatures is blank.\n\n“They saved ink then, now we can’t buy enough paper,” remarked the archivist.\n\n{E:where|A public hearing is set for Thursday at the city Soviet.}"
+      }
+    },
+    {
+      "id": "d07_tree",
+      "headline": "Who Signed for the Loan?",
+      "byline": "Our correspondent",
+      "interest": 7,
+      "text": "{E:tree|The factory committee has ordered a check of subscriptions to the Five-Year Plan loan.} Weaver Klavdia Zuyeva found her name on two lists.\n\n“I signed for one bond myself. Who held my pen for the other?”\n\nThe chairman urged everyone to check the lists before payday. {E:when|On Thursday after the whistle the commission will hear complaints in the factory reading room.}",
+      "violations": {},
+      "essentials": {
+        "tree": {
+          "weight": 2,
+          "truth": false
+        },
+        "when": {
+          "weight": 1,
+          "truth": false
+        }
+      },
+      "alternative": {
+        "headline": "Telegram from Moscow",
+        "byline": "From our correspondents",
+        "text": "{E:tree|The trial of the so-called Industrial Party opened in Moscow on 25 November.} The prosecution accuses a group of engineers of industrial sabotage.\n\nAt the newspaper kiosk in Verkhneozyorsk the telegram was read aloud all evening. People at the back asked for a closer look. The duty clerk typed out two more copies.\n\n{E:when|The printers’ club will hold a reading of the proceedings after work tomorrow.}"
+      }
+    }
+  ]
+}

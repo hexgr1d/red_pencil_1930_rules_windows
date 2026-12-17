@@ -1,0 +1,30 @@
+{
+  "format_version": 1,
+  "id": "414d5924-173b-4a1b-a5c6-afbf58fca9f6",
+  "kind": "gltf",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "8a1b8de23d567054",
+  "source": {
+    "original": "art/s9_chair.glb",
+    "author": "Red Pencil team (tools/make_*.py)",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "Blender 5.3.1 tools/make_*.py (spikes/art)",
+    "notes": null
+  },
+  "cooked": [
+    "s9_chair.gltf-image-0-sampler-0-linear.rtexture",
+    "s9_chair.gltf-image-1-sampler-0-srgb.rtexture",
+    "s9_chair.gltf-image-2-sampler-0-linear.rtexture",
+    "s9_chair.gltf-image-3-sampler-0-srgb.rtexture",
+    "s9_chair.mesh-0-0.lod1.rmesh",
+    "s9_chair.mesh-0-0.lod2.rmesh",
+    "s9_chair.mesh-0-0.lod3.rmesh",
+    "s9_chair.mesh-0-0.rlod",
+    "s9_chair.mesh-0-0.rmesh",
+    "s9_chair.mesh-0-1.rmesh"
+  ]
+}

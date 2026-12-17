@@ -1,0 +1,28 @@
+{
+  "format_version": 1,
+  "id": "ebad697a-8bc4-49a4-a5b8-0aa3d35832ca",
+  "kind": "gltf",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "f0ede3afac3c4a50",
+  "source": {
+    "original": "art/s8_briefcase.glb",
+    "author": "Red Pencil team (tools/make_*.py)",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "Blender 5.3.1 tools/make_*.py (spikes/art)",
+    "notes": null
+  },
+  "cooked": [
+    "s8_briefcase.gltf-image-0-sampler-0-linear.rtexture",
+    "s8_briefcase.gltf-image-1-sampler-0-srgb.rtexture",
+    "s8_briefcase.mesh-0-0.lod1.rmesh",
+    "s8_briefcase.mesh-0-0.lod2.rmesh",
+    "s8_briefcase.mesh-0-0.lod3.rmesh",
+    "s8_briefcase.mesh-0-0.rlod",
+    "s8_briefcase.mesh-0-0.rmesh",
+    "s8_briefcase.mesh-0-1.rmesh"
+  ]
+}

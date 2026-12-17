@@ -1,0 +1,47 @@
+{
+  "format_version": 1,
+  "id": "062ca0b0-6e2e-4df3-abd0-9f52d62ad635",
+  "kind": "gltf",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "e2812c1c27b9b6db",
+  "source": {
+    "original": "art/radio.glb",
+    "author": "Red Pencil team (tools/make_*.py)",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "Blender 5.3.1 tools/make_*.py (spikes/art)",
+    "notes": null
+  },
+  "cooked": [
+    "radio.gltf-image-0-sampler-0-linear.rtexture",
+    "radio.gltf-image-1-sampler-0-srgb.rtexture",
+    "radio.gltf-image-2-sampler-0-linear.rtexture",
+    "radio.gltf-image-3-sampler-0-srgb.rtexture",
+    "radio.gltf-image-4-sampler-0-srgb.rtexture",
+    "radio.mesh-0-0.lod1.rmesh",
+    "radio.mesh-0-0.lod2.rmesh",
+    "radio.mesh-0-0.lod3.rmesh",
+    "radio.mesh-0-0.rlod",
+    "radio.mesh-0-0.rmesh",
+    "radio.mesh-0-1.rmesh",
+    "radio.mesh-0-2.rmesh",
+    "radio.mesh-0-3.rmesh",
+    "radio.mesh-1-0.rmesh",
+    "radio.mesh-2-0.lod1.rmesh",
+    "radio.mesh-2-0.lod2.rmesh",
+    "radio.mesh-2-0.lod3.rmesh",
+    "radio.mesh-2-0.rlod",
+    "radio.mesh-2-0.rmesh",
+    "radio.mesh-2-1.rmesh",
+    "radio.mesh-3-0.lod1.rmesh",
+    "radio.mesh-3-0.lod2.rmesh",
+    "radio.mesh-3-0.lod3.rmesh",
+    "radio.mesh-3-0.rlod",
+    "radio.mesh-3-0.rmesh",
+    "radio.mesh-3-1.rmesh",
+    "radio.mesh-4-0.rmesh"
+  ]
+}

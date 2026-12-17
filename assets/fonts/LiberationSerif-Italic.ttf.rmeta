@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "44b2b8eb-4947-4c2d-b1f2-c4d060313596",
+  "kind": "font",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "706b50f0a4755967",
+  "source": {
+    "original": "/usr/share/fonts/liberation/LiberationSerif-Italic.ttf",
+    "author": "Red Hat, Inc. / Google",
+    "license": "OFL-1.1",
+    "url": "https://github.com/liberationfonts/liberation-fonts",
+    "generator": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "format_version": 1,
+  "id": "7c2b6e37-1666-4a04-abfe-f5818b48232c",
+  "kind": "gltf",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "377c86e65ebd0c97",
+  "source": {
+    "original": "art/s8_galoshes.glb",
+    "author": "Red Pencil team (tools/make_*.py)",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "Blender 5.3.1 tools/make_*.py (spikes/art)",
+    "notes": null
+  },
+  "cooked": [
+    "s8_galoshes.gltf-image-0-sampler-0-srgb.rtexture",
+    "s8_galoshes.mesh-0-0.rmesh",
+    "s8_galoshes.mesh-1-0.lod1.rmesh",
+    "s8_galoshes.mesh-1-0.lod2.rmesh",
+    "s8_galoshes.mesh-1-0.lod3.rmesh",
+    "s8_galoshes.mesh-1-0.rlod",
+    "s8_galoshes.mesh-1-0.rmesh",
+    "s8_galoshes.mesh-1-1.rmesh"
+  ]
+}

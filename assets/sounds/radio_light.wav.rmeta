@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "e98472f5-e16f-4f17-8201-42d9d021e9c9",
+  "kind": "audio",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "2ec2dd315883f82d",
+  "source": {
+    "original": "/tmp/claude-1000/s/350668336254/scratchpad/p7raw/radio_light.wav",
+    "author": "Red Pencil team",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "tools/make_sounds.py",
+    "notes": null
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "format_version": 1,
+  "id": "cfac9637-5e58-4b6d-aeff-d1e6938d04df",
+  "kind": "gltf",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "8bc75e92dec9e524",
+  "source": {
+    "original": "art/safe.glb",
+    "author": "Red Pencil team (tools/make_*.py)",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "Blender 5.3.1 tools/make_*.py (spikes/art)",
+    "notes": null
+  },
+  "cooked": [
+    "safe.gltf-image-0-sampler-0-linear.rtexture",
+    "safe.gltf-image-1-sampler-0-srgb.rtexture",
+    "safe.gltf-image-2-sampler-0-linear.rtexture",
+    "safe.gltf-image-3-sampler-0-srgb.rtexture",
+    "safe.gltf-image-4-sampler-0-linear.rtexture",
+    "safe.gltf-image-5-sampler-0-srgb.rtexture",
+    "safe.gltf-image-6-sampler-0-srgb.rtexture",
+    "safe.mesh-0-0.rmesh",
+    "safe.mesh-0-1.rmesh",
+    "safe.mesh-0-2.rmesh",
+    "safe.mesh-1-0.lod1.rmesh",
+    "safe.mesh-1-0.lod2.rmesh",
+    "safe.mesh-1-0.lod3.rmesh",
+    "safe.mesh-1-0.rlod",
+    "safe.mesh-1-0.rmesh",
+    "safe.mesh-2-0.rmesh",
+    "safe.mesh-3-0.rmesh",
+    "safe.mesh-4-0.rmesh",
+    "safe.mesh-4-1.rmesh",
+    "safe.mesh-4-2.rmesh",
+    "safe.mesh-5-0.rmesh",
+    "safe.mesh-6-0.rmesh",
+    "safe.mesh-6-1.rmesh",
+    "safe.mesh-6-2.rmesh",
+    "safe.mesh-7-0.rmesh",
+    "safe.mesh-8-0.lod1.rmesh",
+    "safe.mesh-8-0.lod2.rmesh",
+    "safe.mesh-8-0.rlod",
+    "safe.mesh-8-0.rmesh",
+    "safe.mesh-9-0.rmesh"
+  ]
+}

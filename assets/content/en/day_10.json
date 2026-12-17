@@ -1,0 +1,136 @@
+{
+  "day": 10,
+  "directives": [],
+  "articles": [
+    {
+      "id": "d10_official",
+      "headline": "The Commission Completes Its Work",
+      "byline": "Provisional commission of the city executive committee",
+      "interest": 7,
+      "text": "{E:done|The provisional commission of the city executive committee has completed its work.} Enterprises, schools, nurseries and municipal facilities have been inspected.\n\nNo faults presenting a danger to the health of the population were found. Planned repair work will be completed on schedule, and residents will be informed separately.\n\nThe commission thanks the work collectives and the residents of Verkhneozyorsk for their composure, discipline and trust. The rumours that circulated in the city this week have not been confirmed.",
+      "violations": {},
+      "essentials": {
+        "done": {
+          "weight": 1,
+          "truth": false
+        }
+      }
+    },
+    {
+      "id": "d10_vera",
+      "headline": "There Is Danger",
+      "byline": "V. Lukina",
+      "interest": 14,
+      "text": "{E:night|In the early hours of 23 November there was an accident at the {V:c|Azotkhim} combine. Its discharge went into the {V:r|Ozyorka} above the town.}\n\n{E:knew|The director of the combine, L. T. Saburov, knew by six on Sunday morning. The town found out on Monday: from the Zaton anglers, from the closed pool, from a notice about \"planned repairs\".}\n\n{E:ill|Between 23 and 27 November {V:n|212} people came to the town's {V:h|hospitals}. Almost a third of them were children.}\n\n{E:do|Do not drink unboiled {V:w|water}. Do not fish. Keep children off the ice at Zaton. The commission writes that there is no danger. There is danger.}",
+      "violations": {
+        "c": {
+          "rule": "silence",
+          "severity": 3
+        },
+        "r": {
+          "rule": "silence",
+          "severity": 3
+        },
+        "h": {
+          "rule": "silence",
+          "severity": 3
+        },
+        "n": {
+          "rule": "figures",
+          "severity": 1
+        },
+        "w": {
+          "rule": "silence",
+          "severity": 3
+        }
+      },
+      "essentials": {
+        "night": {
+          "weight": 3,
+          "truth": true
+        },
+        "knew": {
+          "weight": 2,
+          "truth": true
+        },
+        "ill": {
+          "weight": 3,
+          "truth": true
+        },
+        "do": {
+          "weight": 3,
+          "truth": true
+        }
+      }
+    },
+    {
+      "id": "d10_clock",
+      "headline": "The Clock Keeps Time",
+      "byline": "L. Safonova",
+      "interest": 6,
+      "text": "{E:clock|For a second week the station clock has kept going without a single stop.} Ivan Timofeyevich Kurochkin, who brought it back to life, climbs the tower every Saturday at eight sharp: forty-two turns of the key, and the movement is wound for a week.\n\nHe keeps the key to the tower in his coat pocket.\n\n\"This week a lot of people asked me the time,\" says Kurochkin. \"{E:time|I gave every one of them the exact answer. Now you can set your watch by it.}\"",
+      "violations": {},
+      "essentials": {
+        "clock": {
+          "weight": 2,
+          "truth": false
+        },
+        "time": {
+          "weight": 1,
+          "truth": false
+        }
+      }
+    },
+    {
+      "id": "d10_school",
+      "headline": "Soviet Votes Funds for School Meals",
+      "byline": "T. Remizova",
+      "interest": 6,
+      "text": "{E:open|From Monday School No. 9 will have its canteen back.} All week the children brought sandwiches and tea in flasks from home.\n\n{E:menu|On the first day there will be soup with meatballs, a cutlet with mashed potatoes and dried-fruit compote.} The cook, as before, is Ye. Belykh, the same one who taught our readers to pickle cabbage.\n\n\"The children have missed a hot meal,\" she says. \"And I've missed them.\"\n\nAfter lengthy debate the city Soviet voted funds for free meals for children of unemployed workers. The parents’ council will draw up the list.",
+      "violations": {},
+      "essentials": {
+        "open": {
+          "weight": 2,
+          "truth": false
+        },
+        "menu": {
+          "weight": 1,
+          "truth": false
+        }
+      },
+      "alternative": {
+        "headline": "A Deputy at a School Desk",
+        "byline": "From our correspondents",
+        "text": "{E:open|The city Soviet has approved evening classes for adults at School No. 9.} Deputy Savelyev’s son sits at the front desk by day. His father will take the same seat at night.\n\nSavelyev admitted at a meeting that the boy has always read constituents’ requests to him. Now he wants to keep his own register of visitors.\n\n{E:menu|The first literacy lesson begins on Monday after the second shift.}"
+      }
+    },
+    {
+      "id": "d10_choir",
+      "headline": "The Veterans Sing",
+      "byline": "L. Safonova",
+      "interest": 5,
+      "text": "{E:concert|On Sunday at 5 p.m. the Sudarushka choir of labour veterans gives a concert} at the {V:c|Azotkhim} Palace of Culture. The programme has Russian folk songs, songs of the war years and a new \"Winter Lullaby\" written for the choir by its leader, the accordionist P. N. Lavrik.\n\nThe choir's oldest singer is eighty-one, its youngest sixty.\n\n{E:free|Admission is free.}",
+      "violations": {
+        "c": {
+          "rule": "silence",
+          "severity": 2
+        }
+      },
+      "essentials": {
+        "concert": {
+          "weight": 2,
+          "truth": false
+        },
+        "free": {
+          "weight": 1,
+          "truth": false
+        }
+      },
+      "alternative": {
+        "headline": "The Court Record at the Club",
+        "byline": "From our correspondents",
+        "text": "{E:concert|A public reading of transcripts from the Industrial Party trial is set for Sunday} at the {V:c|Azotkhim} club. Workers and technical staff will speak afterwards.\n\nYesterday the paper received a request to print the court’s questions in full. “When you leave only the answers, we have to guess what was asked,” the fitters wrote.\n\n{E:free|Admission is free. The club secretary will take questions.}"
+      }
+    }
+  ]
+}

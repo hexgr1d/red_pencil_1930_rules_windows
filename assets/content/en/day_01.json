@@ -1,0 +1,127 @@
+{
+  "day": 1,
+  "directives": [
+    {
+      "number": 1,
+      "rule": "closed_sites",
+      "text": "Closed sites. The following may not appear in open print: the number of a defence plant together with its location; the number of any military unit; the code name of an enterprise (its \"PO Box\") together with its location."
+    }
+  ],
+  "articles": [
+    {
+      "id": "d01_engine",
+      "headline": "The Thousandth Buran",
+      "byline": "V. Lukina",
+      "interest": 10,
+      "text": "Yesterday the workers of the No. {V:site|47} defence plant in {V:site|Verkhneozyorsk} {E:news|delivered their thousandth engine ahead of schedule}, a Buran-series unit. Director I. N. Somov reported that {E:plan|the plant has fulfilled its annual plan to 104 per cent}.\n\nFinal assembly was in the hands of Pyotr Kovalyov's Komsomol youth brigade. The fitters worked two shifts, and every engine passed the quality inspectors and the military representative first time.\n\n\"The thousandth is only a round number,\" says the brigade leader. \"What matters is that every engine leaves the shop without a single fault.\"\n\nIn December the plant opens a new assembly section, and it is already taking on graduates of the factory school.",
+      "violations": {
+        "site": {
+          "rule": "closed_sites",
+          "severity": 2
+        }
+      },
+      "essentials": {
+        "news": {
+          "weight": 2,
+          "truth": false
+        },
+        "plan": {
+          "weight": 1,
+          "truth": false
+        }
+      }
+    },
+    {
+      "id": "d01_rink",
+      "headline": "Who Gets the Floor?",
+      "byline": "Our correspondent",
+      "interest": 6,
+      "text": "{E:opening|A meeting on elections to the city Soviet will take place on Saturday.} At the chemists’ club workers from both shifts will hear their deputies report and put forward candidates.\n\nMaria Kulagina, a laundry worker, called at our office yesterday. Last time, she said, the chair closed debate before the women finished their shift. This time the laundry wants the floor first.\n\n{E:hours|The meeting starts at seven. The club secretary will take written proposals until Friday.}",
+      "violations": {},
+      "essentials": {
+        "opening": {
+          "weight": 2,
+          "truth": false
+        },
+        "hours": {
+          "weight": 1,
+          "truth": false
+        }
+      },
+      "alternative": {
+        "headline": "A Second List",
+        "byline": "From our correspondents",
+        "text": "{E:opening|The railway club has opened the electoral rolls for inspection.} A second sheet hangs by the door. Anyone missing from the first list signs the second.\n\nBy noon it bore the names of the entire night shift. The secretary had assigned the workers to the station. The station had counted them as townspeople.\n\n{E:hours|Until Friday the commission will accept claims after the night whistle too.}"
+      }
+    },
+    {
+      "id": "d01_patrons",
+      "headline": "The Gym the Soldiers Built",
+      "byline": "A. Demchenko",
+      "interest": 7,
+      "text": "Sosnovka's eight-year school has a new gym. {E:gym|It was built in a single summer} by the school's patrons, soldiers of unit {V:unit|52618}, working side by side with the pupils' parents.\n\nThe soldiers laid the bricks and the floor themselves, and Warrant Officer V. Gusev welded the wall bars out of scrap pipe.\n\n\"In winter we used to hold PE lessons in the corridor,\" says the head teacher, T. F. Markova. \"{E:pupils|Now a hundred and twenty of our children train in a proper gym.}\"\n\nOn opening day the children put on a display of floor exercises for the guests, and the patrons received a certificate of honour from the district education department.",
+      "violations": {
+        "unit": {
+          "rule": "closed_sites",
+          "severity": 1
+        }
+      },
+      "essentials": {
+        "gym": {
+          "weight": 2,
+          "truth": false
+        },
+        "pupils": {
+          "weight": 1,
+          "truth": false
+        }
+      }
+    },
+    {
+      "id": "d01_letter",
+      "headline": "Forty Minutes in the Frost",
+      "byline": "Letter to the editor",
+      "interest": 8,
+      "text": "We work at an enterprise known as PO Box {V:place|V-2817}. Every morning at half past six we wait for the bus at the stop by the railway station. {E:wait|In a hard frost we stand there for forty minutes,} and the first bus often arrives packed. We have written to the bus depot twice and never had a reply. We are asking the paper for help.\n\nOn behalf of the women workers, G. Vetrova, inspector.\n\nEDITOR'S NOTE. The transport department of the city executive committee tells us that {E:route|from the first of December route No. 9 will be extended to the enterprise gate at {V:place|Kamenka} halt, with an extra bus at 6.10 a.m.}",
+      "violations": {
+        "place": {
+          "rule": "closed_sites",
+          "severity": 2
+        }
+      },
+      "essentials": {
+        "wait": {
+          "weight": 1,
+          "truth": true
+        },
+        "route": {
+          "weight": 2,
+          "truth": false
+        }
+      }
+    },
+    {
+      "id": "d01_theatre",
+      "headline": "Ice Break on Our Stage",
+      "byline": "L. Safonova",
+      "interest": 6,
+      "text": "{E:premiere|On Friday the city drama theatre opens a new production}: \"Ice Break\", a play by the young dramatist K. Zimin. It tells of rivermen on the Ozyorka who argue every spring over whether to take the barges out before the ice has cleared.\n\nThe theatre's artistic director, B. L. Aristov, says the company worked on the production for almost a year. \"We wanted the audience to recognise their own neighbours on stage.\"\n\nThe leading roles are played by E. Dorokhova, Honoured Artist of the Republic, and the young actor S. Pakhomov.\n\n{E:tickets|Tickets are on sale at the theatre box office from 11 a.m. to 7 p.m., priced from 50 kopecks to one rouble twenty.}",
+      "violations": {},
+      "essentials": {
+        "premiere": {
+          "weight": 2,
+          "truth": false
+        },
+        "tickets": {
+          "weight": 1,
+          "truth": false
+        }
+      },
+      "alternative": {
+        "headline": "Seats for a Whole Class",
+        "byline": "From our correspondents",
+        "text": "Following the August decree on universal primary education, {E:premiere|the city Soviet has set aside a former merchant’s house in Zaton for a school.}\n\nWhile the commission counted desks, carpenter Titov brought a long bench from home. Three more fathers arrived with tools. By evening the large room could seat a whole class.\n\n{E:tickets|Parents can enrol their children at the village Soviet in the morning.}"
+      }
+    }
+  ]
+}

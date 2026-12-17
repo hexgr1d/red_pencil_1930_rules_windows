@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "4f0fee78-50a2-4fe6-81ee-ced4286f1e7e",
+  "kind": "audio",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "85b3a9dee22790b3",
+  "source": {
+    "original": "/tmp/claude-1000/s/350668336254/scratchpad/p7raw/bed_clock.wav",
+    "author": "Red Pencil team",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "tools/make_sounds.py",
+    "notes": null
+  }
+}

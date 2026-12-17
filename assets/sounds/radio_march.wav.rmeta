@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "766ab23e-d7d0-4af9-9327-5a05187b73e8",
+  "kind": "audio",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "d227e2f0f9b44f71",
+  "source": {
+    "original": "/tmp/claude-1000/s/350668336254/scratchpad/p7raw/radio_march.wav",
+    "author": "Red Pencil team",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "tools/make_sounds.py",
+    "notes": null
+  }
+}

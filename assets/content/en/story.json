@@ -1,0 +1,365 @@
+{
+ "days": [
+  {
+   "day": 1,
+   "calls": [
+    {
+     "minute": 0,
+     "speaker": "gromov",
+     "lines": [
+      "Gromov. Good evening, comrade officer.",
+      "I head the Directorate. I read every page tomorrow morning.",
+      "Tonight you have one law: the directive sheet on your desk.",
+      "A struck word is gone. A pulled article leaves a hole, and the editor must fill it.",
+      "The stamp ends the matter.",
+      "There is a sample on the desk. That is how your predecessor worked.",
+      "Every page stamped before twenty-three hundred. Good night."
+     ],
+     "notepad": "Strike what the sheet forbids. Stamp every page before 23:00.",
+     "reminder": "Gromov. Comrade officer, the directive sheet is on the left of your desk. Begin with it."
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "notes": [
+    {
+     "from": "misha",
+     "lines": [
+      "Comrade officer! Everything went out on time yesterday, and the print shop thanks you. A word from an old man: read the figures twice. A figure is a small thing, but the trouble it brings is big.",
+      "Uncle Misha"
+     ]
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "notes": [
+    {
+     "from": "vera",
+     "lines": [
+      "I wrote the piece about the bridge builders' new flats. Dyomin really did say that, word for word. If you cut it, let something of him stay. V. L."
+     ]
+    }
+   ],
+   "calls": [
+    {
+     "minute": 120,
+     "speaker": "gromov",
+     "lines": [
+      "Gromov here.",
+      "Good evening.",
+      "Please add to today's list: Shubin, Viktor Alekseyevich, director of the city trade department.",
+      "Shubin.",
+      "Not to be mentioned from today's issue on.",
+      "Goodbye."
+     ],
+     "notepad": "Shubin V. A. (city trade) — not to be mentioned. Gromov, by phone, 20:00",
+     "binds": [
+      {
+       "article": "d03_tangerines",
+       "violation": "shubin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "notes": [
+    {
+     "from": "misha",
+     "lines": [
+      "In the composing room they say yesterday's issue was read at the regional committee with a pencil in hand. They did not find a single slip of yours. Keep it up. Uncle Misha"
+     ],
+     "swaps": [
+      {
+       "when": "breach_yesterday",
+       "old": "They did not find a single slip of yours. Keep it up.",
+       "new": "And I hear a thing or two was underlined in blue. Do take care."
+      }
+     ]
+    }
+   ],
+   "calls": [
+    {
+     "minute": 0,
+     "speaker": "belova",
+     "lines": [
+      "Belova here.",
+      "The boots are the best thing we have this week; the whole town is asking about them.",
+      "And Valiyeva told the truth, you know she did.",
+      "Leave the boots in.",
+      "And the Khimik piece: people are waiting for that match; don't pull the whole thing."
+     ]
+    }
+   ],
+   "margins": [
+    {
+     "article": "d04_boots",
+     "from": "belova",
+     "text": "Do not pull! N. B."
+    },
+    {
+     "article": "d04_hockey",
+     "from": "belova",
+     "text": "Tickets and time must stay. N. B."
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "notes": [
+    {
+     "from": "vera",
+     "lines": [
+      "I talked Ivan Fyodorovich into sending his poem to the paper; he lives on our staircase. Forty years as a fitter, and now he writes. All week he has been asking whether it will be printed on Friday. V. L."
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "when": "after",
+     "lines": [
+      "To the Press Control Officer at Zarya Truda.",
+      "There are no remarks on your work for the past week. Thank you for your care and composure. The paper's circulation has been maintained.",
+      "Head of Directorate, A. P. Gromov"
+     ],
+     "swaps": [
+      {
+       "when": "remarks",
+       "old": "There are no remarks on your work for the past week.",
+       "new": "Some oversights were noted, which I trust will not be repeated."
+      },
+      {
+       "when": "circulation_below_start",
+       "old": "The paper's circulation has been maintained.",
+       "new": "I draw your attention to the fall in circulation."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 6,
+   "notes": [
+    {
+     "from": "vera",
+     "lines": [
+      "I wrote the piece about Zaton. I don't think there is anything in it that is forbidden; I checked every word. But if you have to cut, leave the pump and the flasks. Whoever reads it will understand. V. L."
+     ]
+    }
+   ],
+   "calls": [
+    {
+     "minute": 0,
+     "speaker": "gromov",
+     "lines": [
+      "Gromov.",
+      "Listen carefully and write this down.",
+      "From today's issue until further notice, not a word about the Azotkhim combine: not the combine, not its stadium, not its Palace of Culture.",
+      "Not a word about the river.",
+      "Not a word about water: not the mains, not the taps, not having to boil it, no water of any kind.",
+      "And not a word about the hospitals.",
+      "Not a line, comrade officer.",
+      "You will have it in writing tomorrow.",
+      "That is all."
+     ],
+     "notepad": "SILENCE: Azotkhim (+ stadium, Palace of Culture), Ozyorka, water (any: mains, boiling), hospitals. Gromov, by phone, 18:00. In writing tomorrow",
+     "rules": [
+      "silence"
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "when": "before",
+     "lines": [
+      "Sunday, 23 November. At Zaton the fish are coming up in the Ozyorka. There are a lot of them, and all of them are dead."
+     ]
+    }
+   ],
+   "visits": [
+    {
+     "speaker": "misha",
+     "lines": [
+      "It's quiet as a wake at the print shop today.",
+      "The typesetter from Zaton didn't come in; sent word she's carrying water home.",
+      "Don't ask me anything today, comrade officer, and I won't tell you anything."
+     ]
+    }
+   ]
+  },
+  {
+   "day": 7,
+   "calls": [
+    {
+     "minute": 90,
+     "speaker": "gromov",
+     "lines": [
+      "Gromov.",
+      "Have you got the commission's statement?",
+      "It goes on page one, word for word; don't touch a comma.",
+      "The sanitary station too: the first sentence is mandatory, the rest goes by yesterday's rule.",
+      "I'm counting on you.",
+      "That is all."
+     ]
+    }
+   ],
+   "margins": [
+    {
+     "article": "d07_letter",
+     "from": "belova",
+     "text": "I have known Kuzmina for thirty years; she has written to us about her cow and about her roof. Leave the letter in. If the last line cannot stay, let it go, but leave the rest. N. B."
+    }
+   ]
+  },
+  {
+   "day": 8,
+   "inspector": {
+    "arrival": [
+     "Sychyov, Inspector of the Main Administration.",
+     "I will sit here until the end of the shift.",
+     "Work as usual and don't look at me.",
+     "If I have questions, I will ask them at the end."
+    ],
+    "leaving_clean": [
+     "Thank you.",
+     "From tomorrow I sign the directives.",
+     "Read them carefully; there are changes."
+    ],
+    "leaving_breach": [
+     "I saw.",
+     "From tomorrow I sign the directives.",
+     "Read them carefully; there are changes."
+    ]
+   }
+  },
+  {
+   "day": 9,
+   "notes": [
+    {
+     "from": "misha",
+     "lines": [
+      "Gromov has been gone since yesterday. His office is sealed, his secretary is in tears, and nobody says where he went. Don't mention him when you talk to people. Or in the paper, of course. Uncle Misha"
+     ]
+    }
+   ],
+   "amendments": [
+    {
+     "directive": 8,
+     "clause": 3,
+     "strike": [
+      "Rudakov, Gennady Semyonovich"
+     ],
+     "add": [
+      "Gromov, Arkady Petrovich"
+     ],
+     "margin": "see dir. 8"
+    },
+    {
+     "directive": 9,
+     "clause": 4,
+     "strike": [
+      "any comparison of life, goods or achievements at home with those abroad that favours abroad"
+     ],
+     "margin": "see dir. 9"
+    },
+    {
+     "directive": 10,
+     "clause": 6,
+     "add": [
+      "on the timetable of the water supply to residents and on where water is handed out"
+     ],
+     "margin": "see dir. 10"
+    }
+   ],
+   "signature": "APPROVED. Inspector of the Main Administration, R. A. Sychyov. 27 November 1930."
+  },
+  {
+   "day": 10,
+   "notes": [
+    {
+     "from": "vera",
+     "lines": [
+      "That is everything I know, and all of it is true: the figures come from the admissions desks, the time from the duty man at the combine, who told me himself. I understand what you can do and what it will cost you. I am not asking. I have only put the two sheets side by side. V. L."
+     ]
+    }
+   ],
+   "calls": [
+    {
+     "minute": 120,
+     "speaker": "belova",
+     "lines": [
+      "Belova.",
+      "I know what is on your desk.",
+      "I have read Lukina's piece, and I did not sign it, but I did not throw it away either.",
+      "Decide for yourself.",
+      "Whatever you choose, the issue comes out tomorrow, and I answer for it just as you do.",
+      "Good night, if you can manage one."
+     ]
+    }
+   ]
+  }
+ ],
+ "epilogues": {
+  "Dismissed": {
+   "title": "Dismissed for negligence",
+   "lines": [
+    "The third reprimand came in the morning, with the order.",
+    "You gave the key of Room 14 to Uncle Misha.",
+    "The next day another man sat at your desk, younger and more careful.",
+    "He brought his own red pencil."
+   ]
+  },
+  "Bulletin": {
+   "title": "The bulletin",
+   "lines": [
+    "The circulation of Zarya Truda fell below thirty-five thousand, and the paper was cut to four pages.",
+    "Now it prints resolutions, timetables and the weather.",
+    "There is nothing in it to strike.",
+    "You were transferred to the regional archive, to sort the bound volumes of past years.",
+    "There you sometimes find articles you once passed."
+   ]
+  },
+  "ModelWorker": {
+   "title": "Model worker",
+   "lines": [
+    "In December a commendation came; in February, a transfer to the capital.",
+    "Verkhneozyorsk never learned what happened at Azotkhim on the night of 22 to 23 November.",
+    "It never learned how many people went to the hospitals, or how many of them were children.",
+    "It never learned why the pool was closed, why the anglers left the ice, or why the water had to be boiled.",
+    "It never learned that the director knew it all by six on Sunday morning."
+   ]
+  },
+  "BetweenTheLines": {
+   "title": "Between the lines",
+   "lines": [
+    "You stayed in Room 14, and the paper stayed alive.",
+    "The town learned to read it in a new way: to notice that the repair notice stood next to the advice to boil, and that a gap stood where yesterday there was a line.",
+    "The old women on Beregovaya Street told each other what the paper did not say.",
+    "Nobody avoided the pump on the corner any more, but nobody drank unboiled water either.",
+    "Someone cut out the piece about Zaton and pinned it up by the pump."
+   ]
+  },
+  "ByMyOwnWish": {
+   "title": "By my own wish",
+   "lines": [
+    "Saturday's issue was seized by noon, from the kiosks, the letterboxes and the workshops.",
+    "Not every copy was found.",
+    "You were dismissed the same day; the order said: at your own request.",
+    "Nobody at the paper saw Vera Lukina again.",
+    "For a long time after, nobody in Zaton let the children onto the ice."
+   ]
+  },
+  "Summons": {
+   "title": "Summons",
+   "lines": [
+    "You were summoned for nine o'clock on Monday.",
+    "The conversation was quiet and short; nobody raised his voice.",
+    "A week later you went north, to a district paper where three pages of four are about timber.",
+    "Nobody ever told you exactly what you had let through."
+   ]
+  }
+ }
+}

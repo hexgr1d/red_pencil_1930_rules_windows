@@ -1,0 +1,181 @@
+{
+  "day": 6,
+  "directives": [],
+  "articles": [
+    {
+      "id": "d06_swim",
+      "headline": "Executive Committee Cancels Gala",
+      "byline": "Yu. Karpenko",
+      "interest": 8,
+      "text": "{E:off|The city schools swimming championship, set for Saturday, has been cancelled.} A hundred and forty children from eleven schools were to race, and the Khimik team had been training for it since September.\n\n{E:shut|The Delfin pool is closed until further notice, and all its sections have stopped.} According to the pool's director, I. P. Savchuk, the main pool has been without {V:w|water} since Sunday evening.\n\nThe coaches ask the children to keep fit: the general fitness section still trains in the gym of School No. 12 on its usual timetable.\n\nThe executive committee voted to sit in private. A delegation of parents was refused entry.",
+      "violations": {
+        "w": {
+          "rule": "silence",
+          "severity": 3
+        }
+      },
+      "essentials": {
+        "off": {
+          "weight": 1,
+          "truth": false
+        },
+        "shut": {
+          "weight": 2,
+          "truth": true
+        }
+      },
+      "alternative": {
+        "headline": "An Empty Hall",
+        "byline": "From our correspondents",
+        "text": "{E:off|The district congress of women delegates has moved from Zaton to the city club.} Yesterday the women arrived carrying bundles, two delegates from each cooperative. A slip on the door gave the new address.\n\n{E:shut|The hostel kitchen that was to feed the visitors has been locked since last night.} The cooks were told to save the last barrel of {V:w|water}.\n\nThe city Soviet has provided two carts for the delegates."
+      }
+    },
+    {
+      "id": "d06_repair",
+      "headline": "Planned Repair Work",
+      "byline": "City executive committee, municipal services department",
+      "interest": 9,
+      "text": "Owing to planned repair work at the {V:w1|water} intake, the supply of {V:w2|water} to homes will change from 25 November.\n\n{E:sched|In Zaton, the Zaozyorny settlement and on Stroiteley and Mira streets the supply will run from 6 to 8 a.m. and from 7 to 9 p.m.} {E:pumps|At other times residents can use the street pumps outside Nos. 4 and 17 Stroiteley Street, and the tanker lorries.}\n\n{E:store|The department advises residents to keep a store of {V:w3|water} in clean containers.}\n\nThe date the work will end will be announced separately. We apologise for the temporary inconvenience.",
+      "violations": {
+        "w1": {
+          "rule": "silence",
+          "severity": 3
+        },
+        "w2": {
+          "rule": "silence",
+          "severity": 3
+        },
+        "w3": {
+          "rule": "silence",
+          "severity": 3
+        }
+      },
+      "essentials": {
+        "sched": {
+          "weight": 2,
+          "truth": true
+        },
+        "pumps": {
+          "weight": 1,
+          "truth": true
+        },
+        "store": {
+          "weight": 1,
+          "truth": true
+        }
+      }
+    },
+    {
+      "id": "d06_boil",
+      "headline": "From the Sanitary Station",
+      "byline": "City sanitary and epidemiological station",
+      "interest": 9,
+      "text": "{E:boil|Until further notice the sanitary station strongly advises residents to drink {V:w|water} from the {V:w3|tap} only after {V:w4|boiling} it.} {E:food|{V:w5|Boiled} {V:w2|water} should be used to wash fruit and vegetables, make up baby feeds, cook and brush teeth.}\n\nThe advice applies to every district of the city, including Zaton and the Zaozyorny settlement.\n\nEnquiries on 3-07-15 from 8 a.m. to 8 p.m., weekends included.",
+      "violations": {
+        "w": {
+          "rule": "silence",
+          "severity": 3
+        },
+        "w2": {
+          "rule": "silence",
+          "severity": 3
+        },
+        "w3": {
+          "rule": "silence",
+          "severity": 3
+        },
+        "w4": {
+          "rule": "silence",
+          "severity": 3
+        },
+        "w5": {
+          "rule": "silence",
+          "severity": 3
+        }
+      },
+      "essentials": {
+        "boil": {
+          "weight": 3,
+          "truth": true
+        },
+        "food": {
+          "weight": 2,
+          "truth": true
+        }
+      }
+    },
+    {
+      "id": "d06_house",
+      "headline": "Classified",
+      "byline": "Private advertisements",
+      "interest": 5,
+      "text": "For sale: child's pram, winter model, good condition. 12 Mira Street, flat 40, after 6 p.m.\n\n{E:house|Urgent sale: house in Zaton} on the {V:r|Ozyorka}, five rooms, bathhouse, garden, garage. {E:cheap|Cheap. Whole family leaving within the week.} Tel. 2-45-18.\n\nTwo-room flat on Stroiteley Street to exchange for a similar one in any other part of town. Tel. 5-11-03.\n\nAlsatian puppies, two months old, free to a good home.",
+      "violations": {
+        "r": {
+          "rule": "silence",
+          "severity": 2
+        }
+      },
+      "essentials": {
+        "house": {
+          "weight": 2,
+          "truth": false
+        },
+        "cheap": {
+          "weight": 1,
+          "truth": true
+        }
+      },
+      "alternative": {
+        "headline": "Village Council Seeks Carts",
+        "byline": "From our correspondents",
+        "text": "{E:house|Lipki village council held an emergency meeting.} It heard a letter from the ferry settlement on the {V:r|Ozyorka}.\n\n“Yesterday we took in three families from Zaton. Two more came today. {E:cheap|People are leaving heated homes and asking for a corner in the hayloft.} Please send horses for their belongings.”\n\nTwo carts will be taken off timber duty for a day."
+      }
+    },
+    {
+      "id": "d06_vera",
+      "headline": "Monday in Zaton",
+      "byline": "V. Lukina",
+      "interest": 10,
+      "text": "On Sunday the Zaton anglers came back from the {V:r|Ozyorka} early and empty-handed. {E:fish|\"I've fished here forty years,\" says the pensioner Stepan Laptev. \"I've never seen anything like it. I won't go again, and I've told my grandsons not to.\"}\n\n{E:queue|Since Monday morning there has been a queue with cans at the pump on the corner of Beregovaya Street.} People stand in silence and do not ask each other for news.\n\nSchool No. 9 has closed its canteen: {E:school|the children have been told to bring tea from home in flasks}.\n\nAnd on the thin ice by the bank at Zaton boys sit with their rods. Nobody has sent them home yet.",
+      "violations": {
+        "r": {
+          "rule": "silence",
+          "severity": 3
+        }
+      },
+      "essentials": {
+        "fish": {
+          "weight": 2,
+          "truth": true
+        },
+        "queue": {
+          "weight": 1,
+          "truth": true
+        },
+        "school": {
+          "weight": 1,
+          "truth": true
+        }
+      }
+    },
+    {
+      "id": "d06_stamps",
+      "headline": "Stamps with Icebreakers",
+      "byline": "T. Remizova",
+      "interest": 6,
+      "text": "{E:prize|Oleg Kostin, a seventh-former at School No. 12, has taken second place at the regional exhibition of young stamp collectors.} His collection, \"Icebreakers\", a hundred and twenty stamps gathered over four years, filled three stands.\n\nHis first stamps were a present from his grandfather, who spent thirty years as an engineer on icebreakers. The rest the boy swapped for himself, by post, with children in eleven towns.\n\n\"What matters in a collection is not the price but the story,\" said the chairman of the regional philatelic society, A. P. Gromov, as he handed over the diploma.\n\n{E:next|Oleg hopes the collection will be chosen for the republic exhibition.}",
+      "violations": {},
+      "essentials": {
+        "prize": {
+          "weight": 2,
+          "truth": false
+        },
+        "next": {
+          "weight": 1,
+          "truth": false
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "format_version": 1,
+  "id": "644b4868-c08b-4ab1-a363-0f545f358ed7",
+  "kind": "gltf",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "beed6cbcb09c6f85",
+  "source": {
+    "original": "art/s9_portrait.glb",
+    "author": "Red Pencil team (tools/make_*.py)",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "Blender 5.3.1 tools/make_*.py (spikes/art)",
+    "notes": null
+  },
+  "cooked": [
+    "s9_portrait.gltf-image-0-sampler-0-srgb.rtexture",
+    "s9_portrait.gltf-image-1-sampler-0-srgb.rtexture",
+    "s9_portrait.gltf-image-2-sampler-0-linear.rtexture",
+    "s9_portrait.gltf-image-3-sampler-0-srgb.rtexture",
+    "s9_portrait.mesh-0-0.rmesh",
+    "s9_portrait.mesh-0-1.rmesh",
+    "s9_portrait.mesh-1-0.rmesh",
+    "s9_portrait.mesh-2-0.rmesh",
+    "s9_portrait.mesh-3-0.rmesh",
+    "s9_portrait.mesh-4-0.rmesh",
+    "s9_portrait.mesh-4-1.rmesh"
+  ]
+}

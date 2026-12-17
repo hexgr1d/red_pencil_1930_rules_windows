@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "id": "c442b6a3-4de8-4424-8e95-c31a6aa596f9",
+  "kind": "audio",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "80be5c04f0d87d8d",
+  "source": {
+    "original": "/tmp/claude-1000/s/350668336254/scratchpad/p7raw/voice_a.wav",
+    "author": "Red Pencil team",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "tools/make_sounds.py",
+    "notes": null
+  }
+}

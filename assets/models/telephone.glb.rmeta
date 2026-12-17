@@ -1,0 +1,51 @@
+{
+  "format_version": 1,
+  "id": "dc8142b8-e756-4253-a977-e33d394db943",
+  "kind": "gltf",
+  "settings": {
+    "max_size": null
+  },
+  "dependencies": [],
+  "content_hash": "9884a159a6644dce",
+  "source": {
+    "original": "art/telephone.glb",
+    "author": "Red Pencil team (tools/make_*.py)",
+    "license": "CC0-1.0",
+    "url": null,
+    "generator": "Blender 5.3.1 tools/make_*.py (spikes/art)",
+    "notes": null
+  },
+  "cooked": [
+    "telephone.gltf-image-0-sampler-0-linear.rtexture",
+    "telephone.gltf-image-1-sampler-0-srgb.rtexture",
+    "telephone.gltf-image-2-sampler-0-srgb.rtexture",
+    "telephone.mesh-0-0.lod1.rmesh",
+    "telephone.mesh-0-0.lod2.rmesh",
+    "telephone.mesh-0-0.lod3.rmesh",
+    "telephone.mesh-0-0.rlod",
+    "telephone.mesh-0-0.rmesh",
+    "telephone.mesh-1-0.lod1.rmesh",
+    "telephone.mesh-1-0.lod2.rmesh",
+    "telephone.mesh-1-0.lod3.rmesh",
+    "telephone.mesh-1-0.rlod",
+    "telephone.mesh-1-0.rmesh",
+    "telephone.mesh-1-1.rmesh",
+    "telephone.mesh-2-0.lod1.rmesh",
+    "telephone.mesh-2-0.lod2.rmesh",
+    "telephone.mesh-2-0.lod3.rmesh",
+    "telephone.mesh-2-0.rlod",
+    "telephone.mesh-2-0.rmesh",
+    "telephone.mesh-2-1.rmesh",
+    "telephone.mesh-2-2.lod1.rmesh",
+    "telephone.mesh-2-2.lod2.rmesh",
+    "telephone.mesh-2-2.lod3.rmesh",
+    "telephone.mesh-2-2.rlod",
+    "telephone.mesh-2-2.rmesh",
+    "telephone.mesh-2-3.rmesh",
+    "telephone.mesh-2-4.lod1.rmesh",
+    "telephone.mesh-2-4.lod2.rmesh",
+    "telephone.mesh-2-4.lod3.rmesh",
+    "telephone.mesh-2-4.rlod",
+    "telephone.mesh-2-4.rmesh"
+  ]
+}
